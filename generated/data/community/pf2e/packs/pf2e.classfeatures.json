@@ -2435,5 +2435,16 @@
       "name": "Зоофония"
     }
   },
-  "label": "Class Features"
+  "folders": {
+    "Animist": "Анимист",
+    "Bard": "Бард",
+    "Magus": "Колдун",
+    "Mythic Callings": "Мифические призвания",
+    "Necromancer": "Некромант",
+    "Runesmith": "Рунотворец",
+    "Summoner": "Призыватель",
+    "Thaumaturge": "Тауматург",
+    "Wizard": "Волшебник"
+  },
+  "label": "Классовые особенности"
 }

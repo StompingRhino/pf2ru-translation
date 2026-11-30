@@ -337,5 +337,10 @@
       "name": "Волночувствительность"
     }
   },
-  "label": "Familiar Abilities"
+  "folders": {
+    "Specific Familiary Abilities": "Способности особых фамильяров",
+    "Undead": "Нежить",
+    "Witch": "Ведьма"
+  },
+  "label": "Способности фамильяров"
 }

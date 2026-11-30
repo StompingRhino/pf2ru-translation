@@ -1061,5 +1061,12 @@
       "name": "Связанный с зодиаком"
     }
   },
-  "label": "Backgrounds"
+  "folders": {
+    "Adventure Paths": "Серии приключений",
+    "Adventures": "Приключения",
+    "Campaign": "Кампания",
+    "Faction": "Фракции",
+    "Pathfinder Society": "Общество Искателей"
+  },
+  "label": "Происхождения"
 }

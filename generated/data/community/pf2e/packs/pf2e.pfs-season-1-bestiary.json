@@ -2118,5 +2118,8 @@
       }
     }
   },
-  "label": "Pfs Season 1 Bestiary"
+  "folders": {
+    "Quests": "Задания"
+  },
+  "label": "Сезон 1"
 }

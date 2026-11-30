@@ -5,5 +5,8 @@
       "name": "Злоба"
     }
   },
-  "label": "Campaign Effects"
+  "folders": {
+    "Pathfinder Society": "Общество Искателей"
+  },
+  "label": "Эффекты кампаний"
 }

@@ -1589,5 +1589,8 @@
       }
     }
   },
-  "label": "Pfs Season 5 Bestiary"
+  "folders": {
+    "Quests": "Задания"
+  },
+  "label": "Сезон 5"
 }

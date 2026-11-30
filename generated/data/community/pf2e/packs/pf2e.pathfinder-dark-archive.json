@@ -191,5 +191,9 @@
       "name": "Луноцвет вердюра"
     }
   },
-  "label": "Pathfinder Dark Archive"
+  "folders": {
+    "Hazards": "Опасности",
+    "NPCs": "Персонажи ведущего"
+  },
+  "label": "Dark Archive"
 }

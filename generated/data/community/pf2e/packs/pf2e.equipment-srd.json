@@ -14489,5 +14489,29 @@
       "name": "Перчатки зухры"
     }
   },
-  "label": "Equipment"
+  "folders": {
+    "Aeon Stones": "Камни вечных",
+    "Alchemical Items": "Алхимические предметы",
+    "Artifacts": "Артефакты",
+    "Contracts": "Контракты",
+    "Grimoires": "Гримуары",
+    "Intelligent Weapons": "Разумное оружие",
+    "Magic Ammunition": "Магические боеприпасы",
+    "Magic Armor": "Магическая броня",
+    "Magic Consumables": "Магические одноразовые предметы",
+    "Magic Equipment": "Магическое снаряжение",
+    "Magic Shields": "Магические щиты",
+    "Materials": "Материалы",
+    "Mutagens": "Мутагены",
+    "Poisons": "Яды",
+    "Shrouds": "Покровы",
+    "Spell Catalysts": "Катализаторы заклинаний",
+    "Spellhearts": "Сердца заклинаний",
+    "Staves": "Посохи",
+    "Structures": "Строения",
+    "Tattoos": "Татуировки",
+    "Wands": "Жезлы",
+    "Weapons": "Оружие"
+  },
+  "label": "Снаряжение"
 }

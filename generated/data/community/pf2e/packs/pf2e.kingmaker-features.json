@@ -465,5 +465,15 @@
       "name": "Измотано"
     }
   },
-  "label": "Kingmaker Features"
+  "folders": {
+    "Army Conditions": "Состояния армий",
+    "Army Tactics": "Тактики армий",
+    "Army War Actions (Basic)": "Военные действия армий (базовые)",
+    "Army War Actions (Tactical)": "Военные действия армий (тактические)",
+    "Effects": "Эффекты",
+    "Kingdom Activities": "Занятия королевства",
+    "Kingdom Feats": "Черты королевства",
+    "Kingdom Features": "Особенности королевства"
+  },
+  "label": "Особенности Kingmaker"
 }

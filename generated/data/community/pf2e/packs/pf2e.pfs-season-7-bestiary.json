@@ -534,5 +534,8 @@
       }
     }
   },
-  "label": "Pfs Season 7 Bestiary"
+  "folders": {
+    "Quests": "Задания"
+  },
+  "label": "Сезон 7"
 }

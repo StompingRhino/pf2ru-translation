@@ -1494,5 +1494,9 @@
       }
     }
   },
-  "label": "Pfs Season 4 Bestiary"
+  "folders": {
+    "Bounties": "Заказы",
+    "Quests": "Задания"
+  },
+  "label": "Сезон 4"
 }

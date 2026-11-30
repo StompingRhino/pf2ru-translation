@@ -1,0 +1,29 @@
+{
+  "entries": {},
+  "folders": {
+    "Blight": "Увядание",
+    "Bulwark": "Закрытая",
+    "Dragon": "Дракон",
+    "Ghast": "Вурдалак",
+    "Ghost": "Привидение",
+    "Ghoul": "Упырь",
+    "Golem": "Голем",
+    "Graveknight": "Могильный Рыцарь",
+    "Greater Barghest": "Высший Баргест",
+    "Halfling": "Полурослик",
+    "Leshy": "Леший",
+    "Lich": "Лич",
+    "Martial Artist": "Мастер Боевых Искусств",
+    "Mythic": "Мифические",
+    "Protean": "Протеанин",
+    "Retired": "Отставной",
+    "Skeleton": "Скелет",
+    "Sporeborn": "Рождённый спорами",
+    "Stargut Hydra": "Звездобрюхая гидра",
+    "Union Organizer": "Профсоюзный организатор",
+    "Vampire": "Вампир",
+    "Werecreature": "Оборотень",
+    "Zombie": "Зомби"
+  },
+  "label": "Глоссарий способностей семейств существ"
+}

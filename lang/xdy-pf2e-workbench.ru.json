@@ -1,0 +1,97 @@
+{
+  "xdy-pf2e-workbench": {
+    "macros": {
+      "basicActionMacros": {
+        "actions": {
+          "AdministerFirstAidStabilize": "Первая помощь — Стабилизация",
+          "AdministerFirstAidStopBleeding": "Первая помощь — Остановка кровотечения",
+          "AidASE": "Помощь товарищу (макрос ASE)",
+          "AidPF2eMacros": "Помощь товарищу (PF2e Macros)",
+          "AidToggle": "Помощь товарищу (переключатель)",
+          "AvoidNotice": "Незаметное перемещение",
+          "Balance": "Удержание равновесия",
+          "Climb": "Лазание",
+          "Coerce": "Угроза",
+          "CommandAnAnimal": "Команда животному",
+          "ConcealAnObject": "Спрятать объект",
+          "Craft": "Создание предмета",
+          "CreateADiversionDistractingWords": "Отвлекающий манёвр — Отвлекающие слова",
+          "CreateADiversionGesture": "Отвлекающий манёвр — Жест",
+          "CreateADiversionTrick": "Отвлекающий манёвр — Уловка",
+          "CreateForgery": "Создание подделки",
+          "DecipherWritingArcana": "Расшифровка — Мистицизм",
+          "DecipherWritingOccultism": "Расшифровка — Оккультизм",
+          "DecipherWritingReligion": "Расшифровка — Религия",
+          "DecipherWritingSociety": "Расшифровка — Общество",
+          "Demoralize": "Деморализация",
+          "DisableDevice": "Отключение устройства",
+          "Disarm": "Разоружение",
+          "Escape": "Освобождение",
+          "Feint": "Финт",
+          "FollowTheExpertToggle": "Следование примеру (переключатель)",
+          "ForceOpen": "Ломание",
+          "GatherInformation": "Сбор информации",
+          "Grapple": "Захват",
+          "Hide": "Спрятаться",
+          "Impersonate": "Маскировка",
+          "JumpHigh": "Прыжок в высоту",
+          "JumpLong": "Прыжок в длину",
+          "Lie": "Ложь",
+          "MakeAnImpression": "Улучшение впечатления",
+          "ManeuverInFlight": "Маневрирование в полёте",
+          "PalmAnObject": "Незаметное подбирание",
+          "Perform": "Выступление",
+          "PickALock": "Взлом замка",
+          "RaiseAShieldToggle": "Поднятие щита (переключатель)",
+          "RecallKnowledge": "Вспомнить информацию",
+          "Repair": "Починка предмета",
+          "Reposition": "Перестановка",
+          "Request": "Просьба",
+          "Seek": "Поиск",
+          "SenseDirection": "Ориентирование",
+          "SenseMotive": "Проницательность",
+          "Shove": "Толчок",
+          "Sneak": "Красться",
+          "Squeeze": "Протискивание",
+          "Steal": "Кража",
+          "SubsistSociety": "Самообеспечение — Общество",
+          "SubsistSurvival": "Самообеспечение — Выживание",
+          "Swim": "Плавание",
+          "TakeCoverToggle": "Укрытие (переключатель)",
+          "Track": "Выслеживание",
+          "TreatDisease": "Лечение болезни",
+          "TreatPoison": "Лечение отравления",
+          "TreatWounds": "Лечение ранений",
+          "Trip": "Сбивание с ног",
+          "TumbleThrough": "Перекат"
+        },
+        "agileTrait": "(Быстрое)",
+        "bamShowUnusable": {
+          "hint": "Показывать ли действия, которые персонаж не может использовать из-за отсутствия изучения.",
+          "name": "BAM: Показывать недоступные действия"
+        },
+        "bamTabview": {
+          "hint": "Использовать вкладки в окне Basic Action Macros.",
+          "name": "BAM: Отображение со вкладками"
+        },
+        "cancel": "Отмена",
+        "compendiumNotFound": "Компендиум {compendiumName} не найден",
+        "downtime": "Свободное время",
+        "downtimeShort": "С",
+        "exploration": "Исследование",
+        "explorationShort": "И",
+        "gmMustImport": "Ведущий должен нажать правой кнопкой мыши по компендиуму xdy-pf2e-workbench-macros, выбрать «Импортировать всё содержимое» и поставить галочку «Сохранять ID документов».",
+        "macroNotFound": "Макрос {macroName} не найден",
+        "noActorSelected": "Не выбран актёр (ПИ, ПВ или фамильяр)",
+        "settings": {
+          "showBestBonus": {
+            "hint": "Показывать ли в окне Basic Action Macros, что у выбранного актёра лучший бонус в группе.",
+            "name": "BAM: Показывать лучший бонус в группе"
+          }
+        },
+        "title": "Действия ({name})",
+        "YouAreTheBestInYourParty": "У вас лучший бонус в группе"
+      }
+    }
+  }
+}

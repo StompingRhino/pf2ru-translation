@@ -1705,5 +1705,42 @@
       "name": "Зифус"
     }
   },
-  "label": "Deities"
+  "folders": {
+    "Ancient Osirian Gods": "Древние осирианские боги",
+    "Apocalypse Riders": "Всадники Апокалипсиса",
+    "Archdevils": "Архидьяволы",
+    "Azlanti Pantheon": "Азлантийский пантеон",
+    "Coatl Tribunal": "Трибунал коатлей",
+    "Core Gods": "Основные боги",
+    "Covenants": "Клятвы",
+    "Daemon Harbingers": "Предвестники даймонов",
+    "Demon Lords": "Владыки демонов",
+    "Dragon Gods": "Драконьи боги",
+    "Dwarven Gods": "Дварфийские боги",
+    "Eldest": "Древнейшие",
+    "Elemental Lords": "Владыки стихий",
+    "Elven Gods": "Эльфийские боги",
+    "Empyreal Lords": "Небесные владыки",
+    "Giant Gods": "Боги великанов",
+    "Goblin Gods": "Гоблинские боги",
+    "Green Man Faiths": "Культы Зелёных людей",
+    "Hero-Gods": "Боги-герои",
+    "In Memoriam": "Павшие боги",
+    "Infernal Dukes": "Инфернальные герцоги",
+    "Monitor Demigods": "Полубоги-наблюдатели",
+    "Mwangi Gods": "Боги Мванги",
+    "Orc Gods": "Орочьи боги",
+    "Other Gods": "Прочие боги",
+    "Outer Gods and Great Old Ones": "Внешние боги и Великие Древние",
+    "Pantheons": "Пантеоны",
+    "Philosophies": "Философии",
+    "Qlippoth Lords": "Владыки клипотов",
+    "Queens of the Night": "Королевы ночи",
+    "Sahkil Tormentors": "Мучители сахилов",
+    "Sarkorian Gods": "Саркорийские боги",
+    "The Forsaken": "Покинутые",
+    "Tian Gods": "Тяньские боги",
+    "Vudrani Gods": "Вудранские боги"
+  },
+  "label": "Божества"
 }

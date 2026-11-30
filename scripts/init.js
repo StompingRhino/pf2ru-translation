@@ -4,6 +4,7 @@
  */
 
 import { missingDirectives, fallbackBlock, expandLocalize } from "./lib/automation.mjs";
+import { formatBilingualName } from "./lib/bilingual-name.mjs";
 import { asciiSkillRules } from "./lib/skill-slug.mjs";
 import { englishNames } from "./lib/english-names.mjs";
 import { englishRuleSlugs } from "./lib/rule-slug.mjs";
@@ -11,6 +12,42 @@ import { englishRuleSlugs } from "./lib/rule-slug.mjs";
 const MODULE_ID = "pf2ru-translation";
 const TRANSLATED_LANG = "ru";
 const PACKS_DIR = "generated/data/community/pf2e/packs";
+const SETTING_BILINGUAL_NAMES = "bilingualNames";
+
+/** Клиентская настройка формата названий в компендиумах («перевод / оригинал»). */
+function registerModuleSettings() {
+  if (!game.settings?.register) return;
+  game.settings.register(MODULE_ID, SETTING_BILINGUAL_NAMES, {
+    name: "Показывать оригинальное название (перевод / оригинал)",
+    hint: "Отображает переведённые названия в компендиумах в формате «перевод / оригинал», чтобы работал поиск по английским названиям (в том числе в Compendium Browser). После переключения потребуется перезагрузить клиент.",
+    scope: "client",
+    config: true,
+    type: Boolean,
+    default: false,
+    requiresReload: true,
+  });
+}
+
+function isBilingualNamesEnabled() {
+  try {
+    return game.settings?.get?.(MODULE_ID, SETTING_BILINGUAL_NAMES) === true;
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Название документа: при включённой настройке — «перевод / оригинал» для поиска по английскому
+ * названию в компендиумах и Compendium Browser; при выключенной — перевод как есть.
+ */
+function convertName(value, translation) {
+  if (typeof translation !== "string") return undefined;
+  if (!isBilingualNamesEnabled()) return translation;
+  return formatBilingualName(value, translation);
+}
+
+/** Английское имя в `flags.babele.originalPayload.name` и для `translateField("name")` без перевода. */
+convertName.extract = (value) => (typeof value === "string" ? value : undefined);
 
 /**
  * Описание: перевод плюс хвост автоматизации. Сборка уже вставила директивы по снимку 8.4.1;
@@ -165,6 +202,7 @@ function registerAnimationNameBridge() {
 
 Hooks.once("babele.init", () => {
   if (game.system.id !== "pf2e") return;
+  registerModuleSettings();
   patchSpellRange();
   patchRuleSlugs();
   registerSkillKeyBridge();
@@ -177,15 +215,18 @@ Hooks.once("babele.init", () => {
   }
 
   babele.registerConverters({
+    pf2ruName: convertName,
     pf2ruDescription: convertDescription,
     pf2ruSlug: convertSlug,
   });
+
+  const nameMapping = { path: "name", converter: "pf2ruName" };
 
   // Babele 2.9.1 принимает один объект слоёв отображений; строковые пути
   // обрабатывает его встроенный конвертер с проверкой совместимости типов.
   babele.registerMapping({
     Item: {
-      name: "name",
+      name: nameMapping,
       description: { path: "system.description.value", converter: "pf2ruDescription" },
       prerequisites: "system.prerequisites.value",
       slug: { path: "system", converter: "pf2ruSlug" },
@@ -196,8 +237,17 @@ Hooks.once("babele.init", () => {
       time: "system.time.value",
     },
     Actor: {
-      name: "name",
+      name: nameMapping,
       description: { path: "system.details.publicNotes", converter: "pf2ruDescription" },
+    },
+    Macro: {
+      name: nameMapping,
+    },
+    RollTable: {
+      name: nameMapping,
+    },
+    JournalEntry: {
+      name: nameMapping,
     },
   });
 
