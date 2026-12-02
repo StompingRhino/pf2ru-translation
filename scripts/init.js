@@ -239,6 +239,7 @@ Hooks.once("babele.init", () => {
     Actor: {
       name: nameMapping,
       description: { path: "system.details.publicNotes", converter: "pf2ruDescription" },
+      blurb: "system.details.blurb",
     },
     Macro: {
       name: nameMapping,

@@ -80,18 +80,6 @@
       "description": "Чудовище наносит указанный урон любому количеству существ в его @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{захвате} и обездвиженных им существ. Каждое из этих существ проходит обычное @Check[fortitude|dc:|basic|options:inflicts:unconscious]{испытание Стойкости} с указанной СЛ. При провале существо также оказывается @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{без сознания}, а при успехе ― временно невосприимчиво к потере сознания от Улучшенного сдавливания на 1 минуту.<hr><p class=\"pf2ru-automation\"><strong>Автоматизация:</strong> @Damage[(0)[bludgeoning]] @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]</p>",
       "name": "Улучшенное сдавливание"
     },
-    "Improved Grab": {
-      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ImprovedGrab]</p>",
-      "name": "Улучшенная Хватка"
-    },
-    "Improved Knockdown": {
-      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ImprovedKnockdown]</p>",
-      "name": "Улучшенный Нокдаун"
-    },
-    "Improved Push": {
-      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ImprovedPush]</p>",
-      "name": "Улучшенное Отталкивание"
-    },
     "Knockdown": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Knockdown]</p>",
       "name": "Нокдаун"

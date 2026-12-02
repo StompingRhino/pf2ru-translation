@@ -1859,7 +1859,7 @@
             "ShiftClick": "[Shift-Click] Увеличить на 5"
           }
         },
-        "Search": "Найти в инвенторе",
+        "Search": "Найти в инвентаре",
         "Section": {
           "WeaponsAndShields": "Оружие и щиты"
         },
@@ -5800,7 +5800,7 @@
     "NPCWeaponDamageLabel": "Формула урона",
     "OK": "ОК",
     "OpenActionBrowserTitle": "Открыть просмотр действий",
-    "OpenInventoryBrowser": "Открыть просмотр инвентарей",
+    "OpenInventoryBrowser": "Открыть просмотр инвентаря",
     "OpenItemTitle": "Переключить содержимое контейнера",
     "OpenSpellBrowserTitle": "Открыть просмотр заклинаний",
     "OracleCurses": {
@@ -6464,7 +6464,8 @@
       "Note": "Примечание",
       "Resistance": "Устойчивость",
       "Sense": "Способ восприятия",
-      "Strike": "Удар"
+      "Strike": "Удар",
+      "TempHPShortLabel": "Врем."
     },
     "RULES": {
       "Common": {
@@ -10645,7 +10646,7 @@
       "shield": "Щит",
       "spell": "Заклинание",
       "spellcastingEntry": "Набор заклинаний",
-      "treasure": "Сокровище",
+      "treasure": "Сокровища",
       "weapon": "Оружие"
     },
     "RegionBehavior": {
