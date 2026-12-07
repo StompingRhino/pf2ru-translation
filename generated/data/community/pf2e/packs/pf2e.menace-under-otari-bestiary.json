@@ -33,6 +33,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -105,6 +108,9 @@
     },
     "Drow Priestess (BB)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -112,6 +118,9 @@
     },
     "Drow Sneak (BB)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -122,8 +131,18 @@
         "Dagger": {
           "name": "Кинжал"
         },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Rapier": {
           "name": "Рапира"
+        }
+      }
+    },
+    "Envenomed Lock (BB)": {
+      "items": {
+        "Spine": {
+          "name": "Шип"
         }
       }
     },
@@ -189,6 +208,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -203,11 +225,17 @@
       "items": {
         "Greatsword": {
           "name": "Двуручный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
     "Goblin Warrior (BB)": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -229,6 +257,9 @@
     },
     "Hobgoblin Archer (BB)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -238,6 +269,9 @@
       "items": {
         "Longsword": {
           "name": "Длинный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -319,6 +353,9 @@
     },
     "Kobold Scout (BB)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -389,6 +426,9 @@
       "items": {
         "Greataxe": {
           "name": "Двуручный топор"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -396,6 +436,12 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
@@ -406,6 +452,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -416,6 +465,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         },
         "Shortsword": {
           "name": "Короткий меч"
@@ -431,6 +483,9 @@
     },
     "Pugwampi (BB)": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -509,6 +564,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Splinter": {
+          "name": "Щепка"
         }
       }
     },
@@ -539,6 +597,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -567,6 +628,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Splinter": {
+          "name": "Щепка"
         }
       }
     },
@@ -574,6 +638,9 @@
       "items": {
         "Scythe": {
           "name": "Коса"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -581,11 +648,17 @@
       "items": {
         "Sickle": {
           "name": "Серп"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
     "Umbral Gnome Warrior (BB)": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -622,6 +695,9 @@
         },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -650,6 +726,9 @@
         "Greataxe": {
           "name": "Двуручный топор"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -659,6 +738,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Javelin": {
+          "name": "Пилум"
         },
         "Jaws": {
           "name": "Челюсти"

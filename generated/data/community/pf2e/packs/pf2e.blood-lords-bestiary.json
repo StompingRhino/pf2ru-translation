@@ -37,6 +37,9 @@
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Scythe": {
           "name": "Коса"
         }
@@ -64,6 +67,9 @@
         "Branch": {
           "name": "Ветвь"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Root": {
           "name": "Корень"
         }
@@ -73,6 +79,9 @@
       "items": {
         "Branch": {
           "name": "Ветвь"
+        },
+        "Rock": {
+          "name": "Камень"
         },
         "Root": {
           "name": "Корень"
@@ -109,6 +118,13 @@
         }
       }
     },
+    "Bellator Mortus Soldier": {
+      "items": {
+        "Javelin": {
+          "name": "Пилум"
+        }
+      }
+    },
     "Blaanlool": {
       "items": {
         "Fist": {
@@ -116,6 +132,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -129,6 +148,13 @@
         },
         "Greatsword": {
           "name": "Двуручный меч"
+        }
+      }
+    },
+    "Bone Shard Tough": {
+      "items": {
+        "Bone Shard": {
+          "name": "Осколок кости"
         }
       }
     },
@@ -261,6 +287,9 @@
     },
     "Firebrand Bastion": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Morningstar": {
           "name": "Моргенштерн"
         }
@@ -314,6 +343,9 @@
         "Flail": {
           "name": "Цеп"
         },
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -350,6 +382,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -360,6 +395,9 @@
     },
     "Grace \"The Rhino\" Owano": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -381,6 +419,9 @@
         },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -491,6 +532,9 @@
         "Hand": {
           "name": "Рука"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -547,6 +591,9 @@
     },
     "Lasheeli": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -604,6 +651,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Spike": {
+          "name": "Шип"
         }
       }
     },
@@ -635,6 +685,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -654,8 +707,18 @@
     },
     "Nwanyian Archer": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
+        }
+      }
+    },
+    "Nwanyian Defender": {
+      "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         }
       }
     },
@@ -678,6 +741,9 @@
     },
     "Pesgahi the Poisoner": {
       "items": {
+        "Acid Flask": {
+          "name": "Склянка кислоты"
+        },
         "Claw": {
           "name": "Когти"
         },
@@ -695,6 +761,9 @@
     },
     "Pokmit Bloody-Pike": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -852,6 +921,9 @@
         "Boneyard Lore": {
           "name": "Знание (Костяной Двор)"
         },
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Light Hammer": {
           "name": "Лёгкий молот"
         },
@@ -971,6 +1043,9 @@
         },
         "Divine Spontaneous Spells": {
           "name": "Спонтанные сакральные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -1012,6 +1087,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Rock": {
+          "name": "Камень"
         },
         "Scythe": {
           "name": "Коса"
@@ -1082,6 +1160,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
@@ -1243,6 +1324,9 @@
     },
     "Zuntishan Guard": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Kukri": {
           "name": "Кукри"
         }

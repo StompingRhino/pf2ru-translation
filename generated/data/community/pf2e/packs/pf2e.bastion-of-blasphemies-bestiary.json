@@ -106,6 +106,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -178,6 +181,9 @@
       "items": {
         "Bite": {
           "name": "Укус"
+        },
+        "Bola": {
+          "name": "Бола"
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
@@ -463,6 +469,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Keen Returning Hatchet": {
+          "name": "Острый возвращающийся топорик"
         }
       }
     },

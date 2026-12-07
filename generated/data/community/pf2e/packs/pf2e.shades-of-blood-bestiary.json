@@ -39,6 +39,9 @@
     },
     "Auzmere": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         },
@@ -51,6 +54,9 @@
       "items": {
         "Morningstar": {
           "name": "Моргенштерн"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -143,6 +149,9 @@
     },
     "Dero Sentry": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Greatclub": {
           "name": "Двуручная дубина"
         },
@@ -177,6 +186,9 @@
     },
     "Firitula": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         },
@@ -249,6 +261,9 @@
         "Foot": {
           "name": "Стопа"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Ogre Hook": {
           "name": "Огрский крюк"
         }
@@ -288,6 +303,9 @@
         "Claws": {
           "name": "Когти"
         },
+        "Sling": {
+          "name": "Праща"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -297,6 +315,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
@@ -341,6 +362,9 @@
     },
     "Living Guard": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -390,6 +414,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Splinter": {
+          "name": "Щепка"
         }
       }
     },
@@ -411,6 +438,9 @@
         "Foot": {
           "name": "Стопа"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Ogre Hook": {
           "name": "Огрский крюк"
         }
@@ -426,11 +456,17 @@
         },
         "Netherworld Lore": {
           "name": "Знание (Нижний мир)"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
     "Onak": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         },
@@ -489,6 +525,9 @@
         },
         "Longsword": {
           "name": "Длинный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -504,6 +543,9 @@
     },
     "Tokainen's Chosen": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -513,6 +555,9 @@
       "items": {
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -520,6 +565,9 @@
       "items": {
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -542,6 +590,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       },
       "name": "Вампир-прислужник"
@@ -598,6 +649,9 @@
     },
     "Werebat Warrior": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -625,6 +679,9 @@
     },
     "Zer": {
       "items": {
+        "Alchemical Grenade": {
+          "name": "Алхимическая граната"
+        },
         "Engineering Lore": {
           "name": "Знание (инженерия)"
         },

@@ -173,10 +173,31 @@
         }
       }
     },
+    "Blessed Crossbow Trap": {
+      "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        }
+      }
+    },
     "Bloodletting Scythe Blade": {
       "items": {
         "Scythe": {
           "name": "Коса"
+        }
+      }
+    },
+    "Bloody Barber Ambusher": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
+        }
+      }
+    },
+    "Bloody Barber Leader": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -204,6 +225,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -211,6 +235,9 @@
       "items": {
         "Engineering Lore": {
           "name": "Знание (инженерия)"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         },
         "Sap": {
           "name": "Мягкая дубинка"
@@ -300,6 +327,13 @@
         }
       }
     },
+    "Cog the Ruffian": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
+        }
+      }
+    },
     "Cog the Torchbearer": {
       "items": {
         "Architecture Lore": {
@@ -307,6 +341,9 @@
         },
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
@@ -330,6 +367,9 @@
       "items": {
         "Shortsword": {
           "name": "Короткий меч"
+        },
+        "Sling": {
+          "name": "Праща"
         },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
@@ -451,6 +491,9 @@
     },
     "Eloko (PFS 3-03)": {
       "items": {
+        "Blowgun": {
+          "name": "Духовая трубка"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -497,6 +540,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -509,6 +555,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Rock": {
+          "name": "Камень"
         },
         "Staff": {
           "name": "Посох"
@@ -535,6 +584,9 @@
         },
         "Flail": {
           "name": "Цеп"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -627,6 +679,9 @@
         },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -656,8 +711,18 @@
         }
       }
     },
+    "Hellbound Jailer (3-4)": {
+      "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        }
+      }
+    },
     "Hellbound Jailer (5-6)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -700,6 +765,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Naval Pike": {
+          "name": "Морская пика"
         }
       }
     },
@@ -769,6 +837,9 @@
     },
     "Kobold Scout (PFS 3-99)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -776,6 +847,9 @@
     },
     "Kobold Warrior (PFS 3-99)": {
       "items": {
+        "Sling": {
+          "name": "Праща"
+        },
         "Spear": {
           "name": "Копьё"
         }
@@ -924,6 +998,9 @@
     },
     "Ninth Army Burglar": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -950,6 +1027,9 @@
     },
     "Ninth Army Guard": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -970,6 +1050,9 @@
     },
     "Ninth Army Operative": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
         },
@@ -978,8 +1061,18 @@
         }
       }
     },
+    "Ninth Army Ruffian": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
+        }
+      }
+    },
     "Ninth Army Soldier": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Falchion": {
           "name": "Фальшион"
         },
@@ -1092,6 +1185,20 @@
         }
       }
     },
+    "Poisoned Dart Trap (1-2)": {
+      "items": {
+        "Dart": {
+          "name": "Дротик"
+        }
+      }
+    },
+    "Poisoned Dart Trap (3-4)": {
+      "items": {
+        "Dart": {
+          "name": "Дротик"
+        }
+      }
+    },
     "Poltergeist (Holy Hand)": {
       "items": {
         "Occult Innate Spells": {
@@ -1147,6 +1254,9 @@
     },
     "Revinus (1-2)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1154,6 +1264,9 @@
     },
     "Revinus (3-4)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1170,6 +1283,13 @@
       "items": {
         "Warhammer": {
           "name": "Боевой молот"
+        }
+      }
+    },
+    "Rock Launcher": {
+      "items": {
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -1216,6 +1336,9 @@
     },
     "Shanrigol Mound": {
       "items": {
+        "Bone Shard": {
+          "name": "Осколок кости"
+        },
         "Fleshy Slap": {
           "name": "Увесистый шлепок"
         }
@@ -1225,6 +1348,9 @@
       "items": {
         "Falchion": {
           "name": "Фальшион"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -1232,6 +1358,9 @@
       "items": {
         "Falchion": {
           "name": "Фальшион"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -1242,6 +1371,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -1365,6 +1497,9 @@
     },
     "Thomil Bolyrius (3-4)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -1378,6 +1513,9 @@
     },
     "Thomil Bolyrius (5-6)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -1440,6 +1578,9 @@
       "items": {
         "Greataxe": {
           "name": "Двуручный топор"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -1462,6 +1603,9 @@
     },
     "Uncle Jeb (1-2)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
         },
@@ -1472,6 +1616,9 @@
     },
     "Uncle Jeb (3-4)": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
         },
@@ -1497,6 +1644,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -1507,6 +1657,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Naval Pike": {
+          "name": "Морская пика"
         }
       }
     },
@@ -1550,10 +1703,6 @@
           "name": "Призрачная рука"
         }
       }
-    },
-    "Waking Nightmare": {
-      "description": "<b>Источник:</b> Основная книга правил<br>\n\n<b>Домен:</b> кошмары.<br>\n\n<b>Сотворение</b> <span class=\"action-glyph\">2</span>: жестовый, словесный.<br>\n\n<b>Дистанция:</b> 30 футов. <b>Цели:</b> 1 существо.<br>\n\n<b>Испытание:</b> воли. <b>Длительность:</b> варьируется.\n<hr>\n\nВы заполняете разум существа ужасными образами из его кошмаров.\nЦель проходит испытание Воли.\n<br>\n\n<b>Критический успех:</b> цель избегает эффекта.\n<br>\n\n<b>Успех:</b> цель получает испуг 1.\n<br>\n\n<b>Провал:</b> цель получает испуг 2.\n<br>\n\n<b>Критический провал:</b> цель получает испуг 3.\n<br>\n\nЕсли цель без сознания, когда вы сотворяете на неё это заклинание, она немедленно просыпается и лишь затем проходит испытание. При провале она в дополнение к описанным выше эффектам получает состояние паники на 1 раунд.",
-      "name": "Кошмар Наяву"
     },
     "Weak Hell Hound (PFS 3-07)": {
       "items": {

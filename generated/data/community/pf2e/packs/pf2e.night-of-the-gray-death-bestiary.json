@@ -32,6 +32,9 @@
     },
     "Gray Gardener Assassin": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Kukri": {
           "name": "Кукри"
         }
@@ -119,6 +122,9 @@
     },
     "Zintaya Calbieste": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Kukri": {
           "name": "Кукри"
         }

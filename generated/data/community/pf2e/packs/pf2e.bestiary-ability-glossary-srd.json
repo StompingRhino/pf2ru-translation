@@ -96,17 +96,9 @@
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.LowLightVision]</p>",
       "name": "Сумеречное зрение"
     },
-    "Nimble Dodge": {
-      "description": "<b>Условие:</b> существо выбирает вас целью атаки и вы можете видеть\nатакующего.<br>\n<b>Требования:</b> у вас нет состояния нагруженности.\n<hr>\n\nВы ловко уклоняетесь, получая ситуативный бонус +2 к КБ против спровоцировавшей это ответное действие атаки.",
-      "name": "Проворное Уклонение"
-    },
     "Poison": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Poison]</p>",
       "name": "Яд"
-    },
-    "Power Attack": {
-      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.PowerAttack]</p>",
-      "name": "Сокрушительный Удар"
     },
     "Pull": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Pull]</p>",
@@ -159,10 +151,6 @@
     "Telepathy": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Telepathy]</p>",
       "name": "Телепатия"
-    },
-    "Thoughtsense": {
-      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Thoughtsense]</p>",
-      "name": "Чутьё на мысли"
     },
     "Throw Rock": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ThrowRock]</p>",

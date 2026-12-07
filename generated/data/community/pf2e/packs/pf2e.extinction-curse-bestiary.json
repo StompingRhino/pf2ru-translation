@@ -60,6 +60,9 @@
       "items": {
         "Arcane Innate Spells": {
           "name": "Врождённые мистические заклинания"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
@@ -88,6 +91,9 @@
     },
     "Bitter Truth Bandit": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Hatchet": {
           "name": "Топорик"
         }
@@ -163,6 +169,9 @@
         },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -189,6 +198,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
@@ -237,6 +249,9 @@
         "Bastard Sword": {
           "name": "Меч-бастард"
         },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         }
@@ -246,6 +261,9 @@
       "items": {
         "Bastard Sword": {
           "name": "Меч-бастард"
+        },
+        "Longbow": {
+          "name": "Длинный лук"
         }
       }
     },
@@ -298,6 +316,9 @@
       "items": {
         "Bastard Sword": {
           "name": "Меч-бастард"
+        },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         }
       }
     },
@@ -305,6 +326,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -322,6 +346,9 @@
       "items": {
         "Circus Lore": {
           "name": "Знание (цирк)"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         },
         "Rapier": {
           "name": "Рапира"
@@ -362,6 +389,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
@@ -421,6 +451,9 @@
     },
     "Ginjana Mindkeeper": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -568,6 +601,9 @@
     },
     "Kharostan": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -610,6 +646,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -627,6 +666,9 @@
     },
     "Ledorick Banyan": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -637,6 +679,9 @@
     },
     "Ledorick Banyan (Possessed)": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -746,6 +791,9 @@
     },
     "Pin Tingwheely": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -773,6 +821,9 @@
     },
     "Qormintur": {
       "items": {
+        "Acid Flask": {
+          "name": "Склянка кислоты"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         },
@@ -827,6 +878,9 @@
         },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -874,6 +928,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -909,6 +966,9 @@
     },
     "Shoony Hierarch": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -916,6 +976,9 @@
     },
     "Shoony Militia Member": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -958,6 +1021,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -975,6 +1041,13 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        }
+      }
+    },
+    "Spiked Barricade Trap": {
+      "items": {
+        "Spike": {
+          "name": "Шип"
         }
       }
     },
@@ -1014,6 +1087,9 @@
     },
     "Tanessa Fleer": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1021,6 +1097,9 @@
     },
     "Tashlock Banyan": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -1084,6 +1163,9 @@
     },
     "Urdefhan Hunter": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -1205,6 +1287,9 @@
     },
     "Xulgath Bomber": {
       "items": {
+        "Acid Flask": {
+          "name": "Склянка кислоты"
+        },
         "Claw": {
           "name": "Когти"
         },
@@ -1237,6 +1322,9 @@
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -1260,6 +1348,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -1272,6 +1363,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         },
         "Jaws": {
           "name": "Челюсти"
@@ -1305,6 +1399,9 @@
         "Halberd": {
           "name": "Алебарда"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -1314,6 +1411,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Javelin": {
+          "name": "Пилум"
         },
         "Jaws": {
           "name": "Челюсти"
@@ -1330,6 +1430,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
@@ -1390,6 +1493,9 @@
     },
     "Zinogyvaz": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -1398,6 +1504,9 @@
         },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     }

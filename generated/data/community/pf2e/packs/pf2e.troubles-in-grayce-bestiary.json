@@ -81,6 +81,9 @@
     },
     "Crumbrunk": {
       "items": {
+        "Blowgun": {
+          "name": "Духовая трубка"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -115,6 +118,9 @@
         },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         },
         "Shortsword": {
           "name": "Короткий меч"
@@ -177,6 +183,9 @@
     },
     "Shiverscale Kobold": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -226,6 +235,13 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        }
+      }
+    },
+    "Zini": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
         }
       }
     },

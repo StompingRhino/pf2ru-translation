@@ -106,6 +106,13 @@
         }
       }
     },
+    "Spiky Pit Trap": {
+      "items": {
+        "Spike": {
+          "name": "Шип"
+        }
+      }
+    },
     "Starving Werebat": {
       "items": {
         "Dagger": {

@@ -46,16 +46,17 @@
       }
     },
     "Allegro": {
-      "description": "<b>Источник:</b> Основная книга правил.\n<hr>\n\nВы ускоряете темп выступления, заставляя союзников двигаться быстрее. Вы изучаете фокус-композицию аллегро.",
       "items": {
         "Beak": {
           "name": "Клюв"
         }
-      },
-      "name": "Аллегро"
+      }
     },
     "Ambush Assassin": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Rapier": {
           "name": "Рапира"
         },
@@ -66,6 +67,9 @@
     },
     "Ambush Observer": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -85,6 +89,9 @@
         "Engineering Lore": {
           "name": "Знание (инженерия)"
         },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Kukri": {
           "name": "Кукри"
         }
@@ -100,6 +107,13 @@
         },
         "Lumber Lore": {
           "name": "Знание (древесина)"
+        }
+      }
+    },
+    "Ambush Scout": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -191,13 +205,26 @@
         "Shortsword": {
           "name": "Короткий меч"
         },
+        "Sling": {
+          "name": "Праща"
+        },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
         }
       }
     },
+    "Bloody Barber Ruffian": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
+        }
+      }
+    },
     "Bloody Barber Thief": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -412,6 +439,9 @@
     },
     "Dero Stalker (PFS 4-05)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         }
@@ -492,6 +522,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -499,6 +532,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -589,6 +625,9 @@
     },
     "Elven Hunter": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -607,11 +646,17 @@
         },
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
     "Elven Tracker": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Forest Lore": {
           "name": "Знание (лес)"
         },
@@ -680,6 +725,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Rock": {
+          "name": "Камень"
         },
         "Staff": {
           "name": "Посох"
@@ -762,6 +810,9 @@
     },
     "Grim Rictus Bridge Guard": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         },
@@ -772,6 +823,9 @@
     },
     "Grim Rictus Robber": {
       "items": {
+        "Rock": {
+          "name": "Камень"
+        },
         "Sickle": {
           "name": "Серп"
         }
@@ -833,6 +887,9 @@
     },
     "Liaskra (1-2)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Kukri": {
           "name": "Кукри"
         },
@@ -843,6 +900,9 @@
     },
     "Liaskra (3-4)": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Kukri": {
           "name": "Кукри"
         },
@@ -992,8 +1052,18 @@
         }
       }
     },
+    "Recon Patroller": {
+      "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        }
+      }
+    },
     "Recon Scout": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         }
@@ -1010,6 +1080,9 @@
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -1025,6 +1098,9 @@
         },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
@@ -1118,6 +1194,9 @@
         },
         "Glaive": {
           "name": "Глефа"
+        },
+        "Longbow": {
+          "name": "Длинный лук"
         }
       }
     },
@@ -1145,6 +1224,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -1152,6 +1234,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -1212,6 +1297,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Flintlock Musket": {
+          "name": "Кремнёвый мушкет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         }
@@ -1221,6 +1309,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Flintlock Musket": {
+          "name": "Кремнёвый мушкет"
         },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
@@ -1246,6 +1337,9 @@
         "Occult Prepared Spells": {
           "name": "Подготовленные оккультные заклинания"
         },
+        "Sling": {
+          "name": "Праща"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -1255,6 +1349,9 @@
       "items": {
         "Occult Prepared Spells": {
           "name": "Подготовленные оккультные заклинания"
+        },
+        "Sling": {
+          "name": "Праща"
         },
         "Staff": {
           "name": "Посох"
@@ -1322,6 +1419,9 @@
     },
     "Tsimaan": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -1332,8 +1432,14 @@
         "Hatchet": {
           "name": "Топорик"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Longsword": {
           "name": "Длинный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
@@ -1391,8 +1497,14 @@
         "Hatchet": {
           "name": "Топорик"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Longsword": {
           "name": "Длинный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
@@ -1467,6 +1579,9 @@
     },
     "Witch's Eye": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1474,6 +1589,9 @@
     },
     "Witch's Gaze": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }

@@ -9,6 +9,9 @@
     },
     "Athamaru Pirate": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Longspear": {
           "name": "Длинное копьё"
         }
@@ -16,6 +19,9 @@
     },
     "Athamaru Swab": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Longspear": {
           "name": "Длинное копьё"
         }
@@ -48,6 +54,9 @@
         },
         "Horn": {
           "name": "Рог"
+        },
+        "Naval Pike": {
+          "name": "Морская пика"
         }
       }
     },
@@ -55,6 +64,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
@@ -155,6 +167,9 @@
       "items": {
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -176,6 +191,9 @@
     },
     "Hellknight Armiger": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Hell Lore": {
           "name": "Знание (Преисподняя)"
         },
@@ -294,6 +312,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -345,6 +366,13 @@
         }
       }
     },
+    "Naiad Ship Hunter": {
+      "items": {
+        "Water Orb": {
+          "name": "Водяная сфера"
+        }
+      }
+    },
     "Naiad Warrior": {
       "items": {
         "Aqueous Fist": {
@@ -362,6 +390,9 @@
         },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
+        },
+        "Water Orb": {
+          "name": "Водяная сфера"
         }
       }
     },
@@ -369,6 +400,9 @@
       "items": {
         "Aqueous Fist": {
           "name": "Водяной кулак"
+        },
+        "Water Orb": {
+          "name": "Водяная сфера"
         }
       }
     },
@@ -402,6 +436,13 @@
         }
       }
     },
+    "Pirate Goblin": {
+      "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        }
+      }
+    },
     "Pirate Gorilla": {
       "items": {
         "Fist": {
@@ -424,6 +465,9 @@
         "Dagger": {
           "name": "Кинжал"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -440,6 +484,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       },
       "name": "Cкелет-страж"
@@ -478,6 +525,9 @@
         },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
+        },
+        "Water Orb": {
+          "name": "Водяная сфера"
         }
       }
     },
@@ -491,6 +541,9 @@
         },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
+        },
+        "Water Orb": {
+          "name": "Водяная сфера"
         }
       }
     },

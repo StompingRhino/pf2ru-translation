@@ -11,6 +11,9 @@
       "items": {
         "Greatsword": {
           "name": "Двуручный меч"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -88,6 +91,16 @@
       "items": {
         "Longsword": {
           "name": "Длинный меч"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
+        }
+      }
+    },
+    "Bshez \"Sand Claws\" Shak": {
+      "items": {
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -98,6 +111,9 @@
         },
         "Mercantile Lore": {
           "name": "Знание (торговля)"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -147,6 +163,16 @@
         }
       }
     },
+    "Corrupt Guard": {
+      "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
+        }
+      }
+    },
     "Crucidaemon": {
       "items": {
         "Divine Innate Spells": {
@@ -161,6 +187,9 @@
         },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -183,6 +212,9 @@
     },
     "Dmiri Yoltosha": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -215,11 +247,17 @@
         },
         "Greatsword": {
           "name": "Двуручный меч"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
     "Duergar Slave Lord": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Hatchet": {
           "name": "Топорик"
         },
@@ -230,6 +268,9 @@
     },
     "Ekujae Guardian": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         }
@@ -319,6 +360,9 @@
     },
     "Grippli Archer": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -326,6 +370,9 @@
     },
     "Grippli Greenspeaker": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
         },
@@ -359,6 +406,9 @@
     },
     "Hezle": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -433,6 +483,9 @@
         "Hand": {
           "name": "Рука"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -440,6 +493,9 @@
     },
     "Jahsi": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         }
@@ -480,6 +536,9 @@
     },
     "Kralgurn": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         }
@@ -489,6 +548,9 @@
       "items": {
         "Bite": {
           "name": "Укус"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         },
         "Scimitar": {
           "name": "Скимитар"
@@ -577,11 +639,17 @@
       "items": {
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
     "Mialari Docur": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -602,6 +670,9 @@
     },
     "Nketiah": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -629,6 +700,9 @@
     },
     "Promise Guard": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -680,6 +754,9 @@
     },
     "Scarlet Triad Agent": {
       "items": {
+        "Blowgun": {
+          "name": "Духовая трубка"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -687,6 +764,9 @@
     },
     "Scarlet Triad Boss": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -696,11 +776,17 @@
       "items": {
         "Greatclub": {
           "name": "Двуручная дубина"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
     "Scarlet Triad Enforcer": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -727,6 +813,9 @@
     },
     "Scarlet Triad Poisoner": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -744,6 +833,9 @@
     },
     "Scarlet Triad Sniper": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Pick": {
           "name": "Клевец"
         }
@@ -753,6 +845,9 @@
       "items": {
         "Flail": {
           "name": "Цеп"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -803,6 +898,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spine": {
+          "name": "Шип"
         },
         "Tail": {
           "name": "Хвост"
@@ -872,6 +970,9 @@
         },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -959,6 +1060,9 @@
     },
     "Zephyr Guard": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Scimitar": {
           "name": "Скимитар"
         }

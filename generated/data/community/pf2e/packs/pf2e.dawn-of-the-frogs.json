@@ -2,8 +2,18 @@
   "entries": {
     "Boggard Guard": {
       "items": {
+        "Sling": {
+          "name": "Праща"
+        },
         "Tongue": {
           "name": "Язык"
+        }
+      }
+    },
+    "Hidden Crossbow Trap": {
+      "items": {
+        "Crossbow": {
+          "name": "Арбалет"
         }
       }
     },

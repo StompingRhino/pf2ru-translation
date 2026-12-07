@@ -197,6 +197,9 @@
         "Astronomy Lore": {
           "name": "Знание (астрономия)"
         },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -265,6 +268,9 @@
     },
     "Ilverani Sentry": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -313,6 +319,9 @@
     },
     "Kitari Lambossa": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Scimitar": {
           "name": "Скимитар"
         }
@@ -376,6 +385,9 @@
     },
     "Oaksteward Enforcer (Gatehouse)": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
         },
@@ -431,6 +443,13 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        }
+      }
+    },
+    "Skin Beetle": {
+      "items": {
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },

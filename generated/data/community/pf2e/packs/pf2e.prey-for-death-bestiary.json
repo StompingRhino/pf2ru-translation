@@ -72,6 +72,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -124,6 +127,9 @@
         "Greatsword": {
           "name": "Двуручный меч"
         },
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -173,6 +179,9 @@
       "items": {
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -180,6 +189,9 @@
       "items": {
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -239,6 +251,9 @@
       "items": {
         "Leg": {
           "name": "Нога"
+        },
+        "Spike": {
+          "name": "Шип"
         }
       }
     },
@@ -246,6 +261,9 @@
       "items": {
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -253,6 +271,9 @@
       "items": {
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -261,8 +282,7 @@
         "Foot": {
           "name": "Стопа"
         }
-      },
-      "name": "Темпербрэнд"
+      }
     },
     "The First Blade": {
       "items": {
@@ -314,6 +334,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Mental Blast": {
+          "name": "Ментальный натиск"
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"

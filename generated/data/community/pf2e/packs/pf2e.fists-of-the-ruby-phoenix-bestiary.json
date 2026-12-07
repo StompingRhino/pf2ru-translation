@@ -7,10 +7,27 @@
         }
       }
     },
+    "Agile Warrior": {
+      "items": {
+        "Shuriken": {
+          "name": "Сюрикен"
+        }
+      }
+    },
     "Agile Warrior (Nightmares)": {
       "items": {
         "Halberd": {
           "name": "Алебарда"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
+        }
+      }
+    },
+    "Akila Stormheel": {
+      "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -56,6 +73,9 @@
     },
     "Archery Specialist": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -91,6 +111,9 @@
     },
     "Artus Rodrivan": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Elven Curve Blade": {
           "name": "Эльфийская сабля"
         }
@@ -205,6 +228,9 @@
         "Bo Staff": {
           "name": "Бо"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -214,6 +240,9 @@
       "items": {
         "Bo Staff": {
           "name": "Бо"
+        },
+        "Dart": {
+          "name": "Дротик"
         },
         "Fist": {
           "name": "Кулак"
@@ -225,6 +254,9 @@
         "Bo Staff": {
           "name": "Бо"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -234,6 +266,9 @@
       "items": {
         "Bo Staff": {
           "name": "Бо"
+        },
+        "Dart": {
+          "name": "Дротик"
         },
         "Fist": {
           "name": "Кулак"
@@ -245,6 +280,9 @@
         "Bo Staff": {
           "name": "Бо"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -254,6 +292,9 @@
       "items": {
         "Bo Staff": {
           "name": "Бо"
+        },
+        "Dart": {
+          "name": "Дротик"
         },
         "Fist": {
           "name": "Кулак"
@@ -265,6 +306,9 @@
         "Bo Staff": {
           "name": "Бо"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -274,6 +318,9 @@
       "items": {
         "Bo Staff": {
           "name": "Бо"
+        },
+        "Dart": {
+          "name": "Дротик"
         },
         "Fist": {
           "name": "Кулак"
@@ -324,6 +371,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -391,6 +441,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Dart": {
+          "name": "Дротик"
         }
       }
     },
@@ -398,6 +451,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Dart": {
+          "name": "Дротик"
         }
       }
     },
@@ -405,6 +461,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Dart": {
+          "name": "Дротик"
         }
       }
     },
@@ -434,6 +493,9 @@
         "Bo Staff": {
           "name": "Бо"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -443,6 +505,9 @@
       "items": {
         "Bo Staff": {
           "name": "Бо"
+        },
+        "Dart": {
+          "name": "Дротик"
         },
         "Fist": {
           "name": "Кулак"
@@ -558,6 +623,9 @@
         "Jaws": {
           "name": "Челюсти"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Tail": {
           "name": "Хвост"
         }
@@ -565,6 +633,9 @@
     },
     "Planar Terra-cotta Soldier": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -598,6 +669,9 @@
       "items": {
         "Gauntlet": {
           "name": "Латная рукавица"
+        },
+        "Halfling Sling Staff": {
+          "name": "Полуросличий посох-праща"
         }
       }
     },
@@ -605,6 +679,9 @@
       "items": {
         "Gauntlet": {
           "name": "Латная рукавица"
+        },
+        "Halfling Sling Staff": {
+          "name": "Полуросличий посох-праща"
         }
       }
     },
@@ -681,6 +758,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -688,6 +768,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -748,6 +831,13 @@
         }
       }
     },
+    "Surjit Hamelan": {
+      "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        }
+      }
+    },
     "Syu Tak-nwa (Level 20)": {
       "items": {
         "Occult Prepared Spells": {
@@ -759,6 +849,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -766,6 +859,9 @@
       "items": {
         "Beak": {
           "name": "Клюв"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -835,6 +931,9 @@
     },
     "Umbasi": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -863,6 +962,9 @@
     },
     "Weapon Master": {
       "items": {
+        "Sling": {
+          "name": "Праща"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -872,6 +974,9 @@
       "items": {
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Sling": {
+          "name": "Праща"
         },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
@@ -903,6 +1008,13 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        }
+      }
+    },
+    "Yoh Souran": {
+      "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
         }
       }
     }

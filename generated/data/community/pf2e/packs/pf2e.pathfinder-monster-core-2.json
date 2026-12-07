@@ -90,6 +90,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -117,8 +120,18 @@
         }
       }
     },
+    "Animated Trebuchet": {
+      "items": {
+        "Rock": {
+          "name": "Камень"
+        }
+      }
+    },
     "Aphorite Sharpshooter": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -374,6 +387,9 @@
     },
     "Caligni Vanguard": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Greatsword": {
           "name": "Двуручный меч"
         }
@@ -396,6 +412,9 @@
       "items": {
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -449,6 +468,9 @@
         },
         "Greataxe": {
           "name": "Двуручный топор"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -459,6 +481,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -802,6 +827,9 @@
     },
     "Desert Giant": {
       "items": {
+        "Rock": {
+          "name": "Камень"
+        },
         "Scimitar": {
           "name": "Скимитар"
         }
@@ -994,6 +1022,9 @@
     },
     "Dragonblood Occultist": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -1023,6 +1054,9 @@
       "items": {
         "Bite": {
           "name": "Укус"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -1152,6 +1186,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -1230,6 +1267,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Dart": {
+          "name": "Дротик"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         }
@@ -1239,6 +1279,9 @@
       "items": {
         "Foot": {
           "name": "Стопа"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -1362,6 +1405,9 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Light Ray": {
+          "name": "Луч света"
         }
       }
     },
@@ -1411,6 +1457,9 @@
     },
     "Graveknight Champion": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -1424,6 +1473,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "War Flail": {
           "name": "Боевой цеп"
         },
@@ -1433,7 +1485,6 @@
       }
     },
     "Green Man": {
-      "description": "<b>Источник:</b> Сакральные таинства. Веб-дополнение, Pathfinder #202: Severed at the Root<br>\n<!-- Individual Green Man are lesser deities, capable of granting spells to those who worship them. Green men typically only allow intelligent plants—such as леший—to be their clerics. If another creature proves to be a friend of plants, after a thorough personal vetting, a green man wholeheartedly accepts this strange fleshy worshipper into the fold. While individual green men have different edicts and anathema befitting their personalities, and some neutral good or neutral evil green men might have further changes, the following is a baseline most worshippers of green men follow.<br>\n\n -->\n<i>pf2.ru примечание: данная информация не может быть показана в соответствии с ограничениями лицензии. Описание божества будет переработано и добавлено позже.</i>\n<b>Категория:</b> верования Зелёного Человека.<br>\n<b>Наказы:</b> Discover or create new forms of plant life, foster the growth and well-being of flora, preserve areas of natural wilderness.<br>\n<b>Табу:</b> Allow flagrant abuse of plant life to go unpunished, damage natural environments, harm plant life except in the pursuit of saving greater plant life.\n<br>\n<b>Область интересов:</b> Growth, nature, intelligent plants.<br>\n<b>Религиозный символ:</b> Thick branch with thinner, leafy branches.<br>\n<b>Священное животное:</b> None.<br>\n<b>Священные цвета:</b> Green\n<h2 class=\"h2-header\">Преимущества Последователей</h2>\n<b>Воспитанный в вере:</b> выносливость или Мудрость.<br>\n<b>Божественный источник:</b> излечение.<br>\n<b>Дескриптор:</b> отсутствует.<br>\n<b>Божественный навык:</b> Природа.<br>\n<b>Любимое оружие:</b> дубинка.<br>\n<b>Домены:</b> лечение, мощь, природа, защита.<br>\n<b>Заклинания жреца:</b> 1 круг: призыв растения или гриба, 2 круг: опутывание, 6 круг: опутывающие побеги",
       "items": {
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
@@ -1441,8 +1492,7 @@
         "Vine": {
           "name": "Лиана"
         }
-      },
-      "name": "Green man"
+      }
     },
     "Grimple": {
       "items": {
@@ -1451,6 +1501,9 @@
         },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -1641,7 +1694,6 @@
       }
     },
     "House Drake": {
-      "description": "<b>Источник:</b> Драконий кодекс<br>\nУ вас ярко-голубая и пурпурная чешуя с серебристыми зубами и когтями. Ваши челюсти считаются серебряными, и вы получаете ситуативный бонус +1 к броскам урона против существ с дескриптором бестия. Вы добавляете дьявольский в список известных вам языков.",
       "items": {
         "Arcane Innate Spells": {
           "name": "Врождённые мистические заклинания"
@@ -1649,8 +1701,7 @@
         "Jaws": {
           "name": "Челюсти"
         }
-      },
-      "name": "Домашний дрейк"
+      }
     },
     "Hyakume": {
       "items": {
@@ -1775,6 +1826,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -1905,6 +1959,9 @@
     },
     "Kuribu": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -2151,6 +2208,13 @@
         }
       }
     },
+    "Nagaji Soldier": {
+      "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        }
+      }
+    },
     "Narrik": {
       "items": {
         "Claws": {
@@ -2158,6 +2222,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -2293,6 +2360,9 @@
       "items": {
         "Bite": {
           "name": "Укус"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -2531,6 +2601,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -2541,6 +2614,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         },
         "Staff": {
           "name": "Посох"
@@ -2955,6 +3031,9 @@
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
         },
+        "Sling": {
+          "name": "Праща"
+        },
         "Spear": {
           "name": "Копьё"
         }
@@ -3176,13 +3255,11 @@
       }
     },
     "Shikigami": {
-      "description": "<b>Источник:</b> Тянь-Ша. Руководство по персонажам<br>\n\n<b>Требуемое число способностей:</b> 6.<br>\n\n<b>Дарованные способности:</b> конструкция, полёт, растопка, притвориться мёртвым, живучий, универсальная форма.<br>\n\nСикигами — это маленькие духи, обычно призываемые и привязываемые к бумажной фигурке, которая по задумке должна ограничить их для выполнения поручений и исполнения воли своих хозяев. Однако часто начинающие эзотерики, рискнувшие связаться с сикигами, сами оказываются в их власти.\n\n\n\n\n\n",
       "items": {
         "Fist": {
           "name": "Кулак"
         }
-      },
-      "name": "Сикигами"
+      }
     },
     "Shoggoth": {
       "items": {
@@ -3439,6 +3516,9 @@
     },
     "Strix Kinmate": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -3503,8 +3583,18 @@
         }
       }
     },
+    "Sylph Sneak": {
+      "items": {
+        "Starknife": {
+          "name": "Нож-звезда"
+        }
+      }
+    },
     "Tanuki Village Hero": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         }
@@ -3534,6 +3624,9 @@
       "items": {
         "Mining Lore": {
           "name": "Знание (горное дело)"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -3648,6 +3741,9 @@
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Scythe": {
           "name": "Коса"
         }
@@ -3683,6 +3779,9 @@
     },
     "Tripkee Rain-Caller": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
         },
@@ -3694,6 +3793,9 @@
     "Tripkee Scout": {
       "description": "<b>Источник:</b> Основная книга персонажей ведущего\n<br>\n<b>Вспомнить информацию</b> СЛ 15 • Гуманоид (Общество).<br>\n<b>Внимание:</b> +8; ночное зрение.\n<br>\n<b>Языки:</b> всеобщий, трипки.\n<br>\n<b>Навыки:</b> Акробатика +7, Атлетика +4, Природа +6, Скрытность +7 (+9 в лесах), Выживание +6.\n<br>\n<b>Сил</b> +1, <b>Лвк</b> +4, <b>Вын</b> +2, <b>Инт</b> +0, <b>Мдр</b> +3, <b>Хар</b> -1.\n<br>\n<b>Снаряжение:</b> дротик (5), малое тесло, кожаный доспех, сеть.\n<hr>\n<b>КБ:</b> 17; <b>Стойкость</b> +7, <b>Реакция</b> +9, <b>Воля</b> +6.\n<br>\n<b>ПЗ:</b> 20.\n<hr>\n<b>Скорость:</b> 25 футов, лазание 20 футов; в лесу как дома.\n<br>\n<span class=\"in-box-ability\"><b>В ближнем бою</b> <span class=\"action-glyph\">1</span>: ручное тесло +9 (быстрое, размашистое, фехтовальное), <b>урон:</b> 1d4+1 режущий</span>\n<span class=\"in-box-ability\"><b>В ближнем бою</b> <span class=\"action-glyph\">1</span>: кулак +9 (быстрое, несмертельное, фехтовальное), <b>урон:</b> 1d4+1 дробящий</span>\n<span class=\"in-box-ability\"><b>Дистанционное</b> <span class=\"action-glyph\">1</span>: дротик +9 (быстрое, метательное 20 футов), <b>урон:</b> 1d4+1 колющий</span>\n<span class=\"in-box-ability\"><b>Дистанционное</b> <span class=\"action-glyph\">1</span>: ручное тесло +9 (быстрое, метательное 10 футов, размашистое), <b>урон:</b> 1d4+1 режущий</span>\n<span class=\"in-box-ability\"><b>В лесу как дома:</b> разведчик-трипки игнорирует пересечённую местность, создаваемую растениями и грибами, например кусты, лианы и подлесок.</span>\n<span class=\"in-box-ability\"><b>Забросить сеть</b> <span class=\"action-glyph\">1</span>. <b>Требования:</b> разведчик использует сеть двумя руками. <b>Эффект:</b> разведчик совершает дистанционный Удар (с модификатором +9) по существу Среднего или меньшего размера в пределах 20 футов. При попадании цель получает состояние застигнут врасплох и ситуационный штраф -10 к своей Скорости. При критическом попадании цель вместо этого обездвижена. СЛ Освобождения из сети — 16. Существо рядом с целью может Взаимодействием снять с него сеть.</span>",
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Sickle": {
           "name": "Серп"
         }
@@ -3792,6 +3894,9 @@
     },
     "Urdefhan Warrior": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -3852,6 +3957,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -3883,6 +3991,9 @@
     },
     "Venator": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         }
@@ -3951,6 +4062,9 @@
       "items": {
         "Kukri": {
           "name": "Кукри"
+        },
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -4226,6 +4340,9 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Starknife": {
+          "name": "Нож-звезда"
         }
       }
     },

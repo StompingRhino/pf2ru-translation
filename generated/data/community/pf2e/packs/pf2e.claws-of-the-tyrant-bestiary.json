@@ -28,6 +28,9 @@
         "Forest Lore": {
           "name": "Знание (лес)"
         },
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -37,6 +40,9 @@
       "items": {
         "Battle Axe": {
           "name": "Боевой топор"
+        },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         }
       }
     },
@@ -127,6 +133,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Jaws": {
           "name": "Челюсти"
         }
@@ -193,6 +202,9 @@
     },
     "Splinter Officer": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Rapier": {
           "name": "Рапира"
         },

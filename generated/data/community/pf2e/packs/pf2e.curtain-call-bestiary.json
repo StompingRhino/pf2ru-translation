@@ -168,6 +168,9 @@
     },
     "Girtablilu Guardian": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -175,6 +178,9 @@
     },
     "Girtablilu Sentry": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -200,6 +206,13 @@
         },
         "Tail": {
           "name": "Хвост"
+        }
+      }
+    },
+    "Graverobber": {
+      "items": {
+        "Shuriken": {
+          "name": "Сюрикен"
         }
       }
     },
@@ -256,6 +269,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -560,6 +576,9 @@
         },
         "Shortsword": {
           "name": "Короткий меч"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -607,6 +626,9 @@
         },
         "Shortsword": {
           "name": "Короткий меч"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     }

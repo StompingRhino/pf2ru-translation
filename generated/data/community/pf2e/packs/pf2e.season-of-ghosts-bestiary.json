@@ -17,6 +17,9 @@
         },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -129,6 +132,9 @@
       "items": {
         "Alcohol Lore": {
           "name": "Знание (алкоголь)"
+        },
+        "Crossbow": {
+          "name": "Арбалет"
         },
         "Kukri": {
           "name": "Кукри"
@@ -295,6 +301,9 @@
     },
     "Mercenary Enforcer": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -367,6 +376,9 @@
     },
     "Noppera-bo Trickster": {
       "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -443,6 +455,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -479,8 +494,18 @@
         }
       }
     },
+    "Shrine Caretaker": {
+      "items": {
+        "Fire Mote": {
+          "name": "Крупица огня"
+        }
+      }
+    },
     "Shrine Maiden": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Divine Spontaneous Spells": {
           "name": "Спонтанные сакральные заклинания"
         },
@@ -491,6 +516,9 @@
     },
     "Silkwasp Bandit": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         }

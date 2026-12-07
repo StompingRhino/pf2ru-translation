@@ -40,6 +40,9 @@
     },
     "Blacknoon Apprentice": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -77,6 +80,9 @@
     },
     "Dwarven Monster Hunter": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         }
@@ -98,8 +104,18 @@
     },
     "Fazil": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
+        }
+      }
+    },
+    "Flames of Taargick": {
+      "items": {
+        "Fire Mote": {
+          "name": "Крупица огня"
         }
       }
     },
@@ -234,11 +250,17 @@
     },
     "Hryngar King's Agent": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
@@ -247,6 +269,9 @@
     },
     "Hryngar Officer": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         },
@@ -263,6 +288,9 @@
     },
     "Hryngar Rager": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         },
@@ -288,6 +316,9 @@
         },
         "Shortsword": {
           "name": "Короткий меч"
+        },
+        "Sling": {
+          "name": "Праща"
         },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
@@ -378,6 +409,9 @@
     },
     "Krohan Veldollow": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         },

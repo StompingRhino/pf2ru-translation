@@ -2,6 +2,9 @@
   "entries": {
     "Alyce Quinley": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Forest Lore": {
           "name": "Знание (лес)"
         },
@@ -86,6 +89,9 @@
         "Greataxe": {
           "name": "Двуручный топор"
         },
+        "Rock": {
+          "name": "Камень"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -119,6 +125,9 @@
       "items": {
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
+        },
+        "Sling": {
+          "name": "Праща"
         },
         "Staff": {
           "name": "Посох"
@@ -162,6 +171,9 @@
         },
         "Sickle": {
           "name": "Серп"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -234,6 +246,9 @@
     },
     "Inrik Vanderholl": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Forest Lore": {
           "name": "Знание (лес)"
         },
@@ -258,6 +273,9 @@
     },
     "Koata Inuu": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -303,6 +321,9 @@
         },
         "Greataxe": {
           "name": "Двуручный топор"
+        },
+        "Rock": {
+          "name": "Камень"
         },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
@@ -400,11 +421,17 @@
       "items": {
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
     "Ruzadoya Swiftmane": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Hoof": {
           "name": "Копыто"
         },
@@ -425,6 +452,9 @@
     },
     "Shadebound Pixie Guard": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -457,6 +487,13 @@
         }
       }
     },
+    "Spitting Sawfly": {
+      "items": {
+        "Acid Spit": {
+          "name": "Кислотный плевок"
+        }
+      }
+    },
     "Splintershank": {
       "items": {
         "Claw": {
@@ -464,6 +501,9 @@
         },
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
+        },
+        "Splinter": {
+          "name": "Щепка"
         }
       }
     },
@@ -476,6 +516,9 @@
     },
     "Sylvarindarian": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -539,6 +582,9 @@
       "items": {
         "Battle Axe": {
           "name": "Боевой топор"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         },
         "Dagger": {
           "name": "Кинжал"

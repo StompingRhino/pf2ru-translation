@@ -77,6 +77,9 @@
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
+        "Spit": {
+          "name": "Плевок"
+        },
         "Tail": {
           "name": "Хвост"
         }
@@ -308,6 +311,9 @@
     },
     "Razmiri Blade Assassin": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -342,6 +348,9 @@
     },
     "Rotting Cultist": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -399,6 +408,9 @@
     },
     "Spore Thrall": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Elven Curve Blade": {
           "name": "Эльфийская сабля"
         }
@@ -416,6 +428,9 @@
     },
     "Sporescout": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
@@ -500,6 +515,9 @@
       "items": {
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },

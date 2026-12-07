@@ -4,6 +4,9 @@
       "items": {
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Starknife": {
+          "name": "Нож-звезда"
         }
       }
     },
@@ -11,6 +14,9 @@
       "items": {
         "Rapier": {
           "name": "Рапира"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -18,11 +24,17 @@
       "items": {
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
     "Arika Avertin": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -33,6 +45,9 @@
     },
     "Ascended Disciple": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Machete": {
           "name": "Мачете"
         }
@@ -45,6 +60,9 @@
         },
         "Machete": {
           "name": "Мачете"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -205,6 +223,13 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        }
+      }
+    },
+    "Gurlunk": {
+      "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
         }
       }
     },
@@ -465,8 +490,14 @@
         "Arcane Prepared Spells": {
           "name": "Подготовленные мистические заклинания"
         },
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },

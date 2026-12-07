@@ -70,6 +70,9 @@
       "items": {
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Spine": {
+          "name": "Шип"
         }
       }
     },
@@ -111,6 +114,9 @@
       "items": {
         "Longspear": {
           "name": "Длинное копьё"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -128,6 +134,9 @@
         },
         "Games Lore": {
           "name": "Знание (игры)"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -138,6 +147,9 @@
         },
         "Games Lore": {
           "name": "Знание (игры)"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -148,6 +160,9 @@
         },
         "Divine Prepared Spells": {
           "name": "Подготовленные сакральные заклинания"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
@@ -160,6 +175,9 @@
     },
     "Bloody Berleth": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Shovel": {
           "name": "Лопата"
         }
@@ -194,6 +212,9 @@
     },
     "Calennia": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Hell Lore": {
           "name": "Знание (Преисподняя)"
         },
@@ -245,6 +266,9 @@
     },
     "Child Of Venom": {
       "items": {
+        "Acid Spit": {
+          "name": "Кислотный плевок"
+        },
         "Pseudopod": {
           "name": "Ложноножка"
         },
@@ -257,6 +281,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Spike": {
+          "name": "Шип"
         }
       }
     },
@@ -300,6 +327,9 @@
     },
     "Copper Hand Rogue": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -341,6 +371,13 @@
         }
       }
     },
+    "Dart Barrage": {
+      "items": {
+        "Dart": {
+          "name": "Дротик"
+        }
+      }
+    },
     "Diobel Sweeper Chemist": {
       "items": {
         "Sickle": {
@@ -352,6 +389,9 @@
       "items": {
         "Morningstar": {
           "name": "Моргенштерн"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -372,6 +412,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -411,6 +454,9 @@
     },
     "Franca Laurentz": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -430,6 +476,9 @@
         },
         "Games Lore": {
           "name": "Знание (игры)"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
@@ -442,6 +491,9 @@
     },
     "Garrote Master Assassin": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Dagger": {
           "name": "Кинжал"
         }
@@ -452,6 +504,9 @@
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
         },
+        "Light Ray": {
+          "name": "Луч света"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -461,6 +516,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -503,6 +561,9 @@
     },
     "Gref": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fangs": {
           "name": "Клыки"
         }
@@ -522,6 +583,9 @@
     },
     "Grimwold": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         },
@@ -542,6 +606,9 @@
     },
     "Grospek Lavarsus": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         }
@@ -648,6 +715,9 @@
     },
     "Kekker": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fangs": {
           "name": "Клыки"
         }
@@ -730,6 +800,9 @@
     },
     "Miogimo": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
         },
@@ -743,6 +816,9 @@
     },
     "Miriel Grayleaf": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Dagger": {
           "name": "Кинжал"
         }
@@ -750,6 +826,9 @@
     },
     "Mobana": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Rapier": {
           "name": "Рапира"
         },
@@ -765,6 +844,9 @@
         },
         "Fangs": {
           "name": "Клыки"
+        },
+        "Spit": {
+          "name": "Плевок"
         }
       }
     },
@@ -886,11 +968,17 @@
       "items": {
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
         }
       }
     },
     "Priest of Blackfingers": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Dagger": {
           "name": "Кинжал"
         }
@@ -976,6 +1064,9 @@
     },
     "Shikwashim Mercenary": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -1047,6 +1138,9 @@
     },
     "Sleepless Sun Veteran": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         }
@@ -1061,6 +1155,9 @@
     },
     "Starwatch Commando": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Legal Lore": {
           "name": "Знание (закон)"
         },
@@ -1071,6 +1168,9 @@
     },
     "Svartalfar Killer": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Elven Curve Blade": {
           "name": "Эльфийская сабля"
         }
@@ -1219,6 +1319,9 @@
     },
     "Washboard Dog Tough": {
       "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Morningstar": {
           "name": "Моргенштерн"
         }
@@ -1275,6 +1378,9 @@
         },
         "Morningstar": {
           "name": "Моргенштерн"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },

@@ -4,11 +4,17 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Flintlock Musket": {
+          "name": "Кремнёвый мушкет"
         }
       }
     },
     "Adjutant Hellknight Armiger": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -61,6 +67,9 @@
         "Divine Spontaneous Spells": {
           "name": "Спонтанные сакральные заклинания"
         },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Light Mace": {
           "name": "Лёгкая булава"
         }
@@ -84,6 +93,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Hell Lore": {
           "name": "Знание (Преисподняя)"
         },
@@ -94,6 +106,9 @@
     },
     "Chelaxian Loyalist": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -107,6 +122,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        },
         "Morningstar": {
           "name": "Моргенштерн"
         }
@@ -116,6 +134,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -176,6 +197,9 @@
         "Longsword": {
           "name": "Длинный меч"
         },
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -192,6 +216,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Dart": {
+          "name": "Дротик"
         }
       }
     },
@@ -204,6 +231,9 @@
     },
     "False Hellbreaker": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -263,6 +293,9 @@
     },
     "Hecatinia": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -302,6 +335,9 @@
     },
     "Hestlebeth": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -327,6 +363,9 @@
         },
         "Legal Lore": {
           "name": "Знание (закон)"
+        },
+        "Web": {
+          "name": "Паутина"
         },
         "Wing": {
           "name": "Крыло"
@@ -354,6 +393,9 @@
         "Longsword": {
           "name": "Длинный меч"
         },
+        "Shortbow": {
+          "name": "Короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -361,6 +403,9 @@
     },
     "Jordis Serelli": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -419,6 +464,9 @@
     },
     "Novice Hellknight Armiger": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -432,6 +480,9 @@
     },
     "Novitiate of the Golden Erinys": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -498,6 +549,9 @@
     },
     "Sister Endreah": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -508,6 +562,9 @@
     },
     "Sister of the Golden Erinys": {
       "items": {
+        "Dart": {
+          "name": "Дротик"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -539,6 +596,9 @@
         },
         "Legal Lore": {
           "name": "Знание (закон)"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -549,6 +609,9 @@
         },
         "Tail": {
           "name": "Хвост"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -584,6 +647,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Prepared Spells": {
           "name": "Подготовленные оккультные заклинания"
         }
@@ -607,6 +673,9 @@
     },
     "Viro Ahala": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Gauntlet": {
           "name": "Латная рукавица"
         },

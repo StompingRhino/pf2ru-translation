@@ -50,6 +50,20 @@
         }
       }
     },
+    "Artennod Raike (3-4)": {
+      "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        }
+      }
+    },
+    "Artennod Raike (5-6)": {
+      "items": {
+        "Shortbow": {
+          "name": "Короткий лук"
+        }
+      }
+    },
     "Ash Archer": {
       "items": {
         "Battle Axe": {
@@ -57,6 +71,9 @@
         },
         "Claw": {
           "name": "Когти"
+        },
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -84,11 +101,17 @@
       "items": {
         "Hatchet": {
           "name": "Топорик"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
     "Aspis Veteran Guard": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Falchion": {
           "name": "Фальшион"
         }
@@ -227,6 +250,9 @@
     },
     "Burning Sun Orc (5-6)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Scimitar": {
           "name": "Скимитар"
         }
@@ -234,6 +260,9 @@
     },
     "Burning Sun Orc (7-8)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Scimitar": {
           "name": "Скимитар"
         }
@@ -287,6 +316,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -300,11 +332,17 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
     "Commoner (PFS 2-13)": {
       "items": {
+        "Rock": {
+          "name": "Камень"
+        },
         "Sickle": {
           "name": "Серп"
         }
@@ -363,6 +401,9 @@
     },
     "Daughter Of Cocytus Enforcer": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         },
@@ -374,10 +415,20 @@
         }
       }
     },
+    "Daughter of Cocytus Grunt": {
+      "items": {
+        "Sling": {
+          "name": "Праща"
+        }
+      }
+    },
     "Daughter of Cocytus Tough": {
       "items": {
         "Gauntlet": {
           "name": "Латная рукавица"
+        },
+        "Sling": {
+          "name": "Праща"
         }
       }
     },
@@ -490,6 +541,9 @@
         },
         "Scimitar": {
           "name": "Скимитар"
+        },
+        "Shortbow": {
+          "name": "Короткий лук"
         }
       }
     },
@@ -557,6 +611,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -601,6 +658,9 @@
       "items": {
         "Fangs": {
           "name": "Клыки"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -646,6 +706,9 @@
     },
     "Kareida": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Mace": {
           "name": "Булава"
         },
@@ -670,6 +733,9 @@
     },
     "Kobold Warrior (PFS 2-11)": {
       "items": {
+        "Sling": {
+          "name": "Праща"
+        },
         "Spear": {
           "name": "Копьё"
         }
@@ -704,6 +770,9 @@
     },
     "Master Sergeant Morgroar (3-4)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Halberd": {
           "name": "Алебарда"
         }
@@ -711,6 +780,9 @@
     },
     "Master Sergeant Morgroar (5-6)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Halberd": {
           "name": "Алебарда"
         }
@@ -732,6 +804,9 @@
     },
     "Mercenary Trapper (1-2)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -739,6 +814,9 @@
     },
     "Mercenary Trapper (3-4)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -800,6 +878,12 @@
     },
     "Murta Kronniksdottir (3-4)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -807,6 +891,12 @@
     },
     "Murta Kronniksdottir (5-6)": {
       "items": {
+        "Javelin": {
+          "name": "Пилум"
+        },
+        "Maul": {
+          "name": "Двуручный молот"
+        },
         "Warfare Lore": {
           "name": "Знание (военное дело)"
         }
@@ -836,6 +926,9 @@
       "items": {
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Web": {
+          "name": "Паутина"
         }
       }
     },
@@ -854,6 +947,9 @@
     },
     "Onyx Alliance Agent (7-8)": {
       "items": {
+        "Blowgun": {
+          "name": "Духовая трубка"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -890,6 +986,9 @@
     },
     "Pixie (PFS 2-00)": {
       "items": {
+        "Longbow": {
+          "name": "Длинный лук"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         },
@@ -985,6 +1084,20 @@
         }
       }
     },
+    "Russian Soldier (5-6)": {
+      "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        }
+      }
+    },
+    "Russian Soldier (7-8)": {
+      "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        }
+      }
+    },
     "Saddleback Bunyip": {
       "items": {
         "Jaws": {
@@ -1002,6 +1115,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -1017,6 +1133,9 @@
     },
     "Scorched Earth Orc (Clipper) (5-6)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1024,6 +1143,9 @@
     },
     "Scorched Earth Orc (Clipper) (7-8)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1031,6 +1153,9 @@
     },
     "Scorched Earth Orc (Scout) (5-6)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1038,6 +1163,9 @@
     },
     "Scorched Earth Orc (Scout) (7-8)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1045,6 +1173,9 @@
     },
     "Scorched Earth Orc (Sharpshooter) (5-6)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1052,6 +1183,9 @@
     },
     "Scorched Earth Orc (Sharpshooter) (7-8)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -1064,6 +1198,20 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        }
+      }
+    },
+    "Semyon (5-6)": {
+      "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        }
+      }
+    },
+    "Semyon (7-8)": {
+      "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
         }
       }
     },
@@ -1130,6 +1278,9 @@
     },
     "Solvatar Caryg": {
       "items": {
+        "Crossbow": {
+          "name": "Арбалет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -1204,6 +1355,9 @@
     },
     "Tewakam Nekotek (3-4)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         }
@@ -1211,6 +1365,9 @@
     },
     "Tewakam Nekotek (5-6)": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         }
@@ -1277,6 +1434,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Splinter": {
+          "name": "Щепка"
         }
       }
     },

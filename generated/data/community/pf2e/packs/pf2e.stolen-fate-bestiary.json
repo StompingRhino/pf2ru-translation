@@ -50,6 +50,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Rock": {
+          "name": "Камень"
         }
       }
     },
@@ -72,6 +75,9 @@
     },
     "Blade Mercenary": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -118,6 +124,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -195,6 +204,9 @@
         },
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
         }
       }
     },
@@ -243,6 +255,9 @@
     },
     "Harpy Warbird": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Halberd": {
           "name": "Алебарда"
         }
@@ -296,6 +311,9 @@
     },
     "Mercenary Assassin": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -366,6 +384,9 @@
     },
     "Queen Kawlinawk": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Falchion": {
           "name": "Фальшион"
         }
@@ -419,6 +440,9 @@
     },
     "Shaldar Falls-Far": {
       "items": {
+        "Composite Longbow": {
+          "name": "Композитный длинный лук"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }

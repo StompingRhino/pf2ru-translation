@@ -22,6 +22,9 @@
     },
     "Alethsia": {
       "items": {
+        "Composite Shortbow": {
+          "name": "Композитный короткий лук"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         },
@@ -32,6 +35,9 @@
     },
     "Ambrost Mugland": {
       "items": {
+        "Dueling Pistol": {
+          "name": "Дуэльный пистоль"
+        },
         "Underworld Lore": {
           "name": "Знание (преступный мир)"
         }
@@ -66,6 +72,9 @@
     },
     "Bristlebane": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -95,6 +104,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Spike": {
+          "name": "Шип"
         }
       }
     },
@@ -122,10 +134,20 @@
         }
       }
     },
+    "Clockwork Disposer": {
+      "items": {
+        "Spike": {
+          "name": "Шип"
+        }
+      }
+    },
     "Clockwork Door Warden": {
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Repeating Hand Crossbow": {
+          "name": "Многозарядный ручной арбалет"
         }
       }
     },
@@ -133,6 +155,9 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
@@ -208,6 +233,9 @@
       "items": {
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
+        },
+        "Spine": {
+          "name": "Шип"
         }
       }
     },
@@ -220,6 +248,9 @@
     },
     "Drela": {
       "items": {
+        "Flintlock Musket": {
+          "name": "Кремнёвый мушкет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         },
@@ -238,6 +269,13 @@
         }
       }
     },
+    "Gilded Gunner Assassin": {
+      "items": {
+        "Dueling Pistol": {
+          "name": "Дуэльный пистоль"
+        }
+      }
+    },
     "Gilded Gunner Goon": {
       "items": {
         "Dagger": {
@@ -252,6 +290,9 @@
       "items": {
         "Dagger": {
           "name": "Кинжал"
+        },
+        "Dueling Pistol": {
+          "name": "Дуэльный пистоль"
         }
       }
     },
@@ -293,11 +334,17 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        },
+        "Javelin": {
+          "name": "Пилум"
         }
       }
     },
     "Gunmarshal": {
       "items": {
+        "Flintlock Musket": {
+          "name": "Кремнёвый мушкет"
+        },
         "Shortsword": {
           "name": "Короткий меч"
         }
@@ -462,6 +509,13 @@
         }
       }
     },
+    "Repeater Crossbow Trap": {
+      "items": {
+        "Heavy Crossbow": {
+          "name": "Тяжёлый арбалет"
+        }
+      }
+    },
     "Roxy": {
       "items": {
         "Jaws": {
@@ -476,6 +530,13 @@
       "items": {
         "Pseudopod": {
           "name": "Ложноножка"
+        }
+      }
+    },
+    "Sabora Sharkosa": {
+      "items": {
+        "Dueling Pistol": {
+          "name": "Дуэльный пистоль"
         }
       }
     },
@@ -498,6 +559,9 @@
     },
     "Shoma Lyzerius": {
       "items": {
+        "Acid Flask": {
+          "name": "Склянка кислоты"
+        },
         "Fist": {
           "name": "Кулак"
         },
@@ -520,7 +584,6 @@
       }
     },
     "Slick": {
-      "description": "<b>Источник:</b> Основная книга правил<br>\n<b>Использование:</b> носимая броня. <b>Вес:</b> —\n<hr>\n\nЭта руна делает броню скользкой, как будто она покрыта тонким слоем масла. Вы получаете бонус предмета +1 к проверкам Акробатики для Освобождения или Протискивания.\n<h2 class=\"h2-header h2-header--legacy\">СКОЛЬЗКАЯ<span class=\"item-type\">Предмет 5</span></h2>\n<b>Источник:</b> Основная книга правил<br>\n<b>Цена:</b> 45 зм\n<h2 class=\"h2-header h2-header--legacy\">Скользкая (Улучшенная)<span class=\"item-type\">Предмет 8</span></h2>\n<b>Источник:</b> Основная книга правил<br>\n<b>Цена:</b> 450 зм.<br>\n\nБонус предмета увеличивается до +2.\n<h2 class=\"h2-header h2-header--legacy\">Скользкая (Высшая)<span class=\"item-type\">Предмет 16</span></h2>\n<b>Источник:</b> Основная книга правил<br>\n<b>Цена:</b> 9,000 зм.<br>\n\nБонус предмета увеличивается до +3.",
       "items": {
         "Jaws": {
           "name": "Челюсти"
@@ -531,11 +594,13 @@
         "Tongue": {
           "name": "Язык"
         }
-      },
-      "name": "Скользкая"
+      }
     },
     "Sludgespine Killer": {
       "items": {
+        "Bola": {
+          "name": "Бола"
+        },
         "Jaws": {
           "name": "Челюсти"
         },
@@ -572,6 +637,9 @@
         "Fist": {
           "name": "Кулак"
         },
+        "Pewter Mug": {
+          "name": "Оловянная пивная кружка"
+        },
         "Sap": {
           "name": "Мягкая дубинка"
         }
@@ -602,6 +670,9 @@
     },
     "Vewslog": {
       "items": {
+        "Dueling Pistol": {
+          "name": "Дуэльный пистоль"
+        },
         "Fortune-Telling Lore": {
           "name": "Знание (гадание)"
         },
@@ -612,6 +683,9 @@
     },
     "Vivielle Ramslay": {
       "items": {
+        "Hand Crossbow": {
+          "name": "Ручной арбалет"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
