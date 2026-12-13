@@ -30,6 +30,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Monk Focus Spells": {
+          "name": "Фокальные заклинания монаха"
         }
       }
     },
@@ -61,6 +64,9 @@
     },
     "Edolpho Phinelli": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -191,9 +197,6 @@
     },
     "Pr'rall": {
       "items": {
-        "Bola": {
-          "name": "Бола"
-        },
         "Hunting Lore": {
           "name": "Знание (охота)"
         }

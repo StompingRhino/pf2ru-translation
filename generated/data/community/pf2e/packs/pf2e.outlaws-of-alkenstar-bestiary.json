@@ -15,6 +15,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Primal Innate Spells": {
           "name": "Врождённые первобытные заклинания"
         }
@@ -72,9 +75,6 @@
     },
     "Bristlebane": {
       "items": {
-        "Bola": {
-          "name": "Бола"
-        },
         "Fist": {
           "name": "Кулак"
         },
@@ -104,6 +104,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Dragon Jaws": {
+          "name": "Драконьи челюсти"
         },
         "Spike": {
           "name": "Шип"
@@ -148,6 +151,13 @@
         },
         "Repeating Hand Crossbow": {
           "name": "Многозарядный ручной арбалет"
+        }
+      }
+    },
+    "Clockwork Fabricator": {
+      "items": {
+        "Arm": {
+          "name": "Ловчее щупальце"
         }
       }
     },
@@ -369,6 +379,9 @@
     },
     "I": {
       "items": {
+        "Arm": {
+          "name": "Ловчее щупальце"
+        },
         "Beak": {
           "name": "Клюв"
         },
@@ -480,6 +493,9 @@
     },
     "Powderkeg Punk Bombardier": {
       "items": {
+        "Alchemist's Fire": {
+          "name": "Алхимический огонь"
+        },
         "Fist": {
           "name": "Кулак"
         }
@@ -598,9 +614,6 @@
     },
     "Sludgespine Killer": {
       "items": {
-        "Bola": {
-          "name": "Бола"
-        },
         "Jaws": {
           "name": "Челюсти"
         },

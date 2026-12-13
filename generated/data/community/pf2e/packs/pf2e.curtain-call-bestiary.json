@@ -116,6 +116,9 @@
         "Divine Spontaneous Spells": {
           "name": "Спонтанные сакральные заклинания"
         },
+        "Pincer": {
+          "name": "Клешня"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -130,6 +133,9 @@
     },
     "Fallenta": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -168,6 +174,9 @@
     },
     "Girtablilu Guardian": {
       "items": {
+        "Pincer": {
+          "name": "Клешня"
+        },
         "Shortbow": {
           "name": "Короткий лук"
         },
@@ -178,6 +187,9 @@
     },
     "Girtablilu Sentry": {
       "items": {
+        "Pincer": {
+          "name": "Клешня"
+        },
         "Shortbow": {
           "name": "Короткий лук"
         },

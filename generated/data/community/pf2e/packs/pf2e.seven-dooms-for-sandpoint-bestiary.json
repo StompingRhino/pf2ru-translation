@@ -32,6 +32,9 @@
     },
     "Arika Avertin": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Composite Shortbow": {
           "name": "Композитный короткий лук"
         },
@@ -63,6 +66,9 @@
         },
         "Shortbow": {
           "name": "Короткий лук"
+        },
+        "Sorcerer Bloodline Spells": {
+          "name": "Заклинания наследия чародея"
         }
       }
     },
@@ -230,6 +236,9 @@
       "items": {
         "Composite Shortbow": {
           "name": "Композитный короткий лук"
+        },
+        "Dogslicer": {
+          "name": "Собачий тесак"
         }
       }
     },
@@ -264,6 +273,9 @@
     },
     "Jordus Munt": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -373,6 +385,13 @@
         }
       }
     },
+    "Ripnugget": {
+      "items": {
+        "Dogslicer": {
+          "name": "Собачий тесак"
+        }
+      }
+    },
     "Scarhorn": {
       "items": {
         "Arcane Innate Spells": {
@@ -439,6 +458,13 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        }
+      }
+    },
+    "Tunch": {
+      "items": {
+        "Dogslicer": {
+          "name": "Собачий тесак"
         }
       }
     },

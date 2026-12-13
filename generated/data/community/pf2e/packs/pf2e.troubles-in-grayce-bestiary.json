@@ -240,6 +240,9 @@
     },
     "Zini": {
       "items": {
+        "Dogslicer": {
+          "name": "Собачий тесак"
+        },
         "Sling": {
           "name": "Праща"
         }

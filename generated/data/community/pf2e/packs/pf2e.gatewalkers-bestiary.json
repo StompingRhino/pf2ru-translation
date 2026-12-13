@@ -294,6 +294,9 @@
       "items": {
         "Arcane Innate Spells": {
           "name": "Врождённые мистические заклинания"
+        },
+        "Library Lore": {
+          "name": "Знание (библиотеки)"
         }
       }
     },
@@ -321,6 +324,9 @@
       "items": {
         "Hand Crossbow": {
           "name": "Ручной арбалет"
+        },
+        "Main-Gauche": {
+          "name": "Дага"
         },
         "Scimitar": {
           "name": "Скимитар"
@@ -448,6 +454,9 @@
     },
     "Skin Beetle": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Spit": {
           "name": "Плевок"
         }
@@ -529,6 +538,9 @@
     },
     "Vhisa Resgrido": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },

@@ -14,7 +14,7 @@
     },
     "Attack of Opportunity": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>",
-      "name": "Внеочередная Атака"
+      "name": "Внеочередная атака"
     },
     "Aura": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Aura]</p>",
@@ -26,7 +26,7 @@
     },
     "Catch Rock": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.CatchRock]</p>",
-      "name": "Ловля Камня"
+      "name": "Ловля камня"
     },
     "Change Shape": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>",
@@ -69,7 +69,7 @@
       "name": "Выстроиться"
     },
     "Frightful Presence": {
-      "description": "(аура, ментальный, ужас, эмоции) существо, впервые вошедшее в область, проходит @Check[will|dc:|options:area-effect,inflicts:frightened]{испытание Воли} и вне зависимости от его результата временно невосприимчиво к Пугающему присутствию этого чудовища на 1 минуту.\n<br>\n\n<b>Критический успех:</b> существо избегает эффекта.\n<br>\n\n<b>Успех:</b> существо получает @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{испуг} 1.\n<br>\n\n<b>Провал:</b> существо получает испуг 2.\n<br>\n\n<b>Критический провал:</b> существо получает испуг 4.",
+      "description": "(аура, ментальный, ужас, эмоции) существо, впервые вошедшее в область, проходит @Check[will|dc:|options:area-effect,inflicts:frightened]{испытание Воли} и вне зависимости от его результата временно невосприимчиво к Пугающему присутствию этого чудовища на 1 минуту.\n<br>\n<b>Критический успех:</b> существо избегает эффекта.\n<br>\n<b>Успех:</b> существо получает @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{испуг} 1.\n<br>\n<b>Провал:</b> существо получает испуг 2.\n<br>\n<b>Критический провал:</b> существо получает испуг 4.",
       "name": "Пугающее присутствие"
     },
     "Grab": {
@@ -122,7 +122,7 @@
     },
     "Retributive Strike": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.RetributiveStrike]</p>",
-      "name": "Удар Возмездия"
+      "name": "Удар возмездия"
     },
     "Scent": {
       "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Scent]</p>",
@@ -134,7 +134,7 @@
     },
     "Sneak Attack": {
       "description": "Если враг оказывается неспособен себя защитить, чудовище умело пользуется этим, нанося ему дополнительный урон. Если чудовище совершает Удар по @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{застигнутой врасплох} цели, используя  оружие ближнего боя (или безоружную атаку) с дескрипторами «быстрое» или «фехтовальное» или дистанционную атаку оружием, то дополнительно наносите 1d6 урона за точность.  Если чудовище совершает дистанционную атаку метательным оружием ближнего боя, оно также должно обладать дескрипторами «быстрое» или «фехтовальное».",
-      "name": "Атака Исподтишка"
+      "name": "Атака исподтишка"
     },
     "Stench": {
       "description": "(аура, обоняние) существо, оказавшееся в области или начавшее в ней свой ход, проходит @Check[fortitude|dc:|options:area-effect,inflicts:sickened,inflicts:slowed]{испытание Стойкости} и при провале получает тошноту 1 (а при критическом провале — также и @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{замедление} 1, пока длится @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{тошнота}). Существо, успешно прошедшее испытание или избавившееся от тошноты, временно невосприимчиво к любому смраду на 1 минуту.",

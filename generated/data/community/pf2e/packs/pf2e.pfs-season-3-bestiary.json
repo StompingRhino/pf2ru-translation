@@ -213,6 +213,9 @@
         "Claw": {
           "name": "Когти"
         },
+        "Lance": {
+          "name": "Кавалерийская пика"
+        },
         "Longsword": {
           "name": "Длинный меч"
         }
@@ -233,6 +236,9 @@
     },
     "Branwaen": {
       "items": {
+        "Clan Dagger": {
+          "name": "Клановый кинжал"
+        },
         "Engineering Lore": {
           "name": "Знание (инженерия)"
         },
@@ -344,11 +350,17 @@
         },
         "Hand Crossbow": {
           "name": "Ручной арбалет"
+        },
+        "Torch": {
+          "name": "Факел"
         }
       }
     },
     "Cole Farsen, Advisor": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -966,6 +978,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Monk Focus Spells": {
+          "name": "Фокальные заклинания монаха"
         }
       }
     },
@@ -976,6 +991,9 @@
         },
         "Fist": {
           "name": "Кулак"
+        },
+        "Monk Focus Spells": {
+          "name": "Фокальные заклинания монаха"
         }
       }
     },
@@ -1448,6 +1466,9 @@
     },
     "Tascio Raetullus (3-4)": {
       "items": {
+        "Main-Gauche": {
+          "name": "Дага"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -1455,6 +1476,9 @@
     },
     "Tascio Raetullus (5-6)": {
       "items": {
+        "Main-Gauche": {
+          "name": "Дага"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -1497,6 +1521,12 @@
     },
     "Thomil Bolyrius (3-4)": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
+        "Bardic Lore": {
+          "name": "Знание барда"
+        },
         "Crossbow": {
           "name": "Арбалет"
         },
@@ -1513,6 +1543,12 @@
     },
     "Thomil Bolyrius (5-6)": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
+        "Bardic Lore": {
+          "name": "Знание барда"
+        },
         "Crossbow": {
           "name": "Арбалет"
         },
@@ -1576,6 +1612,9 @@
     },
     "Tyrannical Interrogator": {
       "items": {
+        "Champion Devotion Spells": {
+          "name": "Заклинания преданности поборника"
+        },
         "Greataxe": {
           "name": "Двуручный топор"
         },
@@ -1631,6 +1670,9 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        },
+        "Lance": {
+          "name": "Кавалерийская пика"
         },
         "Longsword": {
           "name": "Длинный меч"
@@ -1722,6 +1764,9 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     }

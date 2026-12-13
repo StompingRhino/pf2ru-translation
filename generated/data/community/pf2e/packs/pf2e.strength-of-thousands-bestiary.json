@@ -39,6 +39,9 @@
     },
     "Alate Ant": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -193,6 +196,13 @@
         }
       }
     },
+    "Cataclysm Beetle": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
     "Chromatic Ooze": {
       "items": {
         "Pseudopod": {
@@ -332,6 +342,9 @@
     },
     "Fire-pot Ubanu": {
       "items": {
+        "Alchemist's Fire": {
+          "name": "Алхимический огонь"
+        },
         "Primal Spontaneous Spells": {
           "name": "Спонтанные первобытные заклинания"
         },
@@ -407,13 +420,26 @@
       "items": {
         "Foot": {
           "name": "Стопа"
+        },
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     },
     "Giant Mining Bee": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Stinger": {
           "name": "Жало"
+        }
+      }
+    },
+    "Giant Silverfish": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     },
@@ -426,6 +452,9 @@
     },
     "Giant Worker Bee": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -630,6 +659,13 @@
         }
       }
     },
+    "Khefak Scuttler": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
     "Kilia Mwibo": {
       "items": {
         "Root": {
@@ -690,6 +726,9 @@
     },
     "Living Sun-Spire": {
       "items": {
+        "Arm": {
+          "name": "Ловчее щупальце"
+        },
         "Spear": {
           "name": "Копьё"
         }
@@ -697,6 +736,9 @@
     },
     "Loakan": {
       "items": {
+        "Book": {
+          "name": "Книга"
+        },
         "Cooking Lore": {
           "name": "Знание (кулинария)"
         },
@@ -877,6 +919,9 @@
     },
     "Red Commander Ant": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -884,6 +929,9 @@
     },
     "Red Guard Ant": {
       "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        },
         "Stinger": {
           "name": "Жало"
         }
@@ -1097,6 +1145,9 @@
     },
     "Takulu Ot": {
       "items": {
+        "Library Lore": {
+          "name": "Знание (библиотеки)"
+        },
         "Staff": {
           "name": "Посох"
         }
@@ -1140,6 +1191,13 @@
       "items": {
         "Claw": {
           "name": "Когти"
+        }
+      }
+    },
+    "Thasteron Khefak": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     },

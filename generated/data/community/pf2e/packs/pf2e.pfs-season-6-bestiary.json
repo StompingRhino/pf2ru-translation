@@ -362,6 +362,9 @@
         "Hand Crossbow": {
           "name": "Ручной арбалет"
         },
+        "Main-Gauche": {
+          "name": "Дага"
+        },
         "Rapier": {
           "name": "Рапира"
         }
@@ -954,6 +957,13 @@
         }
       }
     },
+    "Giant Stinkbug": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
     "Greater Gargarthezul": {
       "items": {
         "Tentacle": {
@@ -965,6 +975,9 @@
       "items": {
         "Divine Innate Spells": {
           "name": "Врождённые сакральные заклинания"
+        },
+        "Pincer": {
+          "name": "Клешня"
         },
         "Stinger": {
           "name": "Жало"
@@ -998,6 +1011,9 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        },
+        "Pincer": {
+          "name": "Клешня"
         },
         "Tail": {
           "name": "Хвост"
@@ -1086,6 +1102,9 @@
         },
         "Hand Crossbow": {
           "name": "Ручной арбалет"
+        },
+        "Main-Gauche": {
+          "name": "Дага"
         },
         "Rapier": {
           "name": "Рапира"
@@ -1395,6 +1414,13 @@
       "items": {
         "Primal Prepared Spells": {
           "name": "Подготовленные первобытные заклинания"
+        }
+      }
+    },
+    "Ōmukade": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     },
@@ -2047,6 +2073,13 @@
         }
       }
     },
+    "Weak Wood Beetle": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
     "Weak Wood Scamp": {
       "items": {
         "Arcane Innate Spells": {
@@ -2103,6 +2136,13 @@
         },
         "Jaws": {
           "name": "Челюсти"
+        }
+      }
+    },
+    "Wood Beetle": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
         }
       }
     },

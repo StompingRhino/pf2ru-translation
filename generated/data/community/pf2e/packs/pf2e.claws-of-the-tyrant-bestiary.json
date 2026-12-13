@@ -192,6 +192,9 @@
     },
     "Seldeg Bhedlis": {
       "items": {
+        "Champion Devotion Spells": {
+          "name": "Заклинания преданности поборника"
+        },
         "Fist": {
           "name": "Кулак"
         },

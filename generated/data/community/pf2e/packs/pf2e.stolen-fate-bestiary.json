@@ -523,6 +523,9 @@
     },
     "Svaryr Soldier": {
       "items": {
+        "Champion Devotion Spells": {
+          "name": "Заклинания преданности поборника"
+        },
         "Dagger": {
           "name": "Кинжал"
         },
@@ -802,6 +805,9 @@
         },
         "Mercantile Lore": {
           "name": "Знание (торговля)"
+        },
+        "Monk Focus Spells": {
+          "name": "Фокальные заклинания монаха"
         }
       }
     },
@@ -828,6 +834,9 @@
         },
         "Battle Axe": {
           "name": "Боевой топор"
+        },
+        "Sorcerer Bloodline Spells": {
+          "name": "Заклинания наследия чародея"
         }
       }
     },

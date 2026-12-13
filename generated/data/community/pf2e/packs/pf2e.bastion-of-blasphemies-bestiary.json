@@ -46,6 +46,9 @@
     },
     "Aznithakantus": {
       "items": {
+        "Bardic Lore": {
+          "name": "Знание барда"
+        },
         "Claw": {
           "name": "Когти"
         },
@@ -181,9 +184,6 @@
       "items": {
         "Bite": {
           "name": "Укус"
-        },
-        "Bola": {
-          "name": "Бола"
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"

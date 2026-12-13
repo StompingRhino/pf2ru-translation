@@ -32,6 +32,9 @@
       "items": {
         "Arcane Spontaneous Spells": {
           "name": "Спонтанные мистические заклинания"
+        },
+        "Sorcerer Bloodline Spells": {
+          "name": "Заклинания наследия чародея"
         }
       }
     },
@@ -95,6 +98,9 @@
     },
     "Fluff Fang (Level 4)": {
       "items": {
+        "Bard Composition Spells": {
+          "name": "Заклинания композиции барда"
+        },
         "Labor Lore": {
           "name": "Знание (рабочие)"
         },
@@ -274,6 +280,9 @@
     },
     "Rhin": {
       "items": {
+        "Bardic Lore": {
+          "name": "Знание барда"
+        },
         "Occult Spontaneous Spells": {
           "name": "Спонтанные оккультные заклинания"
         },
@@ -397,6 +406,9 @@
         },
         "Occult Innate Spells": {
           "name": "Врождённые оккультные заклинания"
+        },
+        "Wizard School Spells": {
+          "name": "Заклинания школы волшебника"
         }
       }
     },

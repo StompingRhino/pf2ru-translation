@@ -10,6 +10,13 @@
         }
       }
     },
+    "Giant Swamp Fly": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
     "Hidden Crossbow Trap": {
       "items": {
         "Crossbow": {
@@ -21,6 +28,20 @@
       "items": {
         "Fist": {
           "name": "Кулак"
+        }
+      }
+    },
+    "Swamp Beetle": {
+      "items": {
+        "Mandibles": {
+          "name": "Жвалы"
+        }
+      }
+    },
+    "Two Tusk": {
+      "items": {
+        "Tusks": {
+          "name": "Бивни"
         }
       }
     },
